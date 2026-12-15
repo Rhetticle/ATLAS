@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=MPU_GPIO_PG14 Pin=J1-P119
+Added Pin To Net: NetName=MPU_GPIO_PJ9 Pin=J1-P119
+Added Pin To Net: NetName=MPU_GPIO_PJ9 Pin=U1-M1
+Added Net: Name=MPU_GPIO_PJ9

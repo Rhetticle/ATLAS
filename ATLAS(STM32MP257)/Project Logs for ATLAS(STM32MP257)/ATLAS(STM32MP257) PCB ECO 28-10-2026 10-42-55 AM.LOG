@@ -1,0 +1,61 @@
+Removed Pin From Net: NetName=ETH_PHY_G125CK Pin=R14-2
+Removed Pin From Net: NetName=MPU_GRX0 Pin=R15-2
+Removed Pin From Net: NetName=MPU_GRX1 Pin=R16-2
+Removed Pin From Net: NetName=MPU_GRX2 Pin=R17-2
+Removed Pin From Net: NetName=NetR13_1 Pin=R19-1
+Removed Pin From Net: NetName=MPU_GRX3 Pin=R19-2
+Change Component Footprint: Designator=C158 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C159 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C160 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C161 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C162 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C163 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C164 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C165 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C166 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C167 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C168 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C169 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C170 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C171 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C172 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C156 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C157 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=R7 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R8 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R9 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R10 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R11 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R12 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R13 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R14 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R15 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R16 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R17 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R18 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R19 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R20 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R21 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R22 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R23 Old Footprint=RES-0603 New Footprint=RES-0402
+Added Pin To Net: NetName=ETH_PHY_G125CK Pin=R14-1
+Added Pin To Net: NetName=MPU_GRX0 Pin=R15-1
+Added Pin To Net: NetName=MPU_GRX1 Pin=R16-1
+Added Pin To Net: NetName=MPU_GRX2 Pin=R17-1
+Added Pin To Net: NetName=MPU_GRX3 Pin=R19-1
+Added Pin To Net: NetName=NetR13_1 Pin=R19-2
+Added Pin To Net: NetName=NetR14_2 Pin=R14-2
+Added Pin To Net: NetName=NetR14_2 Pin=U4-41
+Added Net: Name=NetR14_2
+Added Pin To Net: NetName=NetR15_2 Pin=R15-2
+Added Pin To Net: NetName=NetR15_2 Pin=R20-2
+Added Pin To Net: NetName=NetR15_2 Pin=U4-32
+Added Net: Name=NetR15_2
+Added Pin To Net: NetName=NetR16_2 Pin=R16-2
+Added Pin To Net: NetName=NetR16_2 Pin=R21-2
+Added Pin To Net: NetName=NetR16_2 Pin=U4-31
+Added Net: Name=NetR16_2
+Added Pin To Net: NetName=NetR17_2 Pin=R17-2
+Added Pin To Net: NetName=NetR17_2 Pin=R22-2
+Added Pin To Net: NetName=NetR17_2 Pin=U4-28
+Added Net: Name=NetR17_2

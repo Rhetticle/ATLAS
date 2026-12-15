@@ -1,0 +1,11 @@
+Added Component: Designator=R41(RES-0201)
+Added Pin To Net: NetName=GND Pin=R41-1
+Added Pin To Net: NetName=LCD0_BKLT_PWM Pin=U1-A12
+Added Pin To Net: NetName=LCD0_VDD_EN Pin=U1-B12
+Added Pin To Net: NetName=LCD0_BKLT_EN Pin=U1-B13
+Added Pin To Net: NetName=MPU_DSI_TE Pin=U1-B20
+Added Pin To Net: NetName=NetR41_2 Pin=R41-2
+Added Pin To Net: NetName=NetR41_2 Pin=U1-E8
+Added Net: Name=NetR41_2
+Added Member To Class: ClassName=MPU - DDR Member=Component R41 200
+Added Member To Class: ClassName=DSI_PAIRS Member=Wire NetR41_2

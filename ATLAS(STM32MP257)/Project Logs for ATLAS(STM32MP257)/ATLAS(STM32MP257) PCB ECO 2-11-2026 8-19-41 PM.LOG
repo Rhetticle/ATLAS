@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=MPU_UART6_RX Pin=U1-AB4
+Removed Pin From Net: NetName=MPU_UART6_TX Pin=U1-Y2
+Added Pin To Net: NetName=MPU_UART5_RX Pin=U1-AB4
+Added Pin To Net: NetName=MPU_UART5_TX Pin=U1-Y2

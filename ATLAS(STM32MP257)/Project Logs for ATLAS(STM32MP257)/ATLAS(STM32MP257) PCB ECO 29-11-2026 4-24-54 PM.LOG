@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=GND Pin=C186-1
+Removed Pin From Net: NetName=ETH1V2 Pin=C186-2
+Removed Pin From Net: NetName=ETH1V2 Pin=U2-16
+Removed Pin From Net: NetName=MPU_SDMMC1_D3 Pin=U5-A2
+Removed Pin From Net: NetName=GND Pin=U5-P1
+Removed Member From Class: ClassName=PMIC Buck Member=C186
+Added Component: Designator=C48(CAP-0603)
+Added Pin To Net: NetName=ETH1V2 Pin=C48-1
+Added Pin To Net: NetName=GND Pin=C48-2
+Added Pin To Net: NetName=ETH1V2 Pin=U2-5
+Added Member To Class: ClassName=PMIC LDO+CTRL Member=Component C48 4u7F

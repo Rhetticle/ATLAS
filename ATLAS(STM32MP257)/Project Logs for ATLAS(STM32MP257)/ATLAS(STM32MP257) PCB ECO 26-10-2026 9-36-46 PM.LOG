@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=DDR_DQ5 Pin=U1-T20
+Added Pin To Net: NetName=DDR_DQ6 Pin=U1-T20

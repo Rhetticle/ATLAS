@@ -1,0 +1,22 @@
+Added Component: Designator=R38(RES-0201)
+Added Pin To Net: NetName=1V8 Pin=R38-2
+Added Pin To Net: NetName=MPU_OCTOSPI_P2_CLK Pin=J1-P56
+Added Pin To Net: NetName=MPU_OCTOSPI_P2_CLK Pin=U1-A11
+Added Net: Name=MPU_OCTOSPI_P2_CLK
+Added Pin To Net: NetName=MPU_OCTOSPI_P2_IO0 Pin=J1-P58
+Added Pin To Net: NetName=MPU_OCTOSPI_P2_IO0 Pin=U1-C11
+Added Net: Name=MPU_OCTOSPI_P2_IO0
+Added Pin To Net: NetName=MPU_OCTOSPI_P2_IO1 Pin=J1-P57
+Added Pin To Net: NetName=MPU_OCTOSPI_P2_IO1 Pin=U1-D11
+Added Net: Name=MPU_OCTOSPI_P2_IO1
+Added Pin To Net: NetName=MPU_OCTOSPI_P2_IO2 Pin=J1-S56
+Added Pin To Net: NetName=MPU_OCTOSPI_P2_IO2 Pin=U1-C10
+Added Net: Name=MPU_OCTOSPI_P2_IO2
+Added Pin To Net: NetName=MPU_OCTOSPI_P2_IO3 Pin=J1-S57
+Added Pin To Net: NetName=MPU_OCTOSPI_P2_IO3 Pin=U1-E10
+Added Net: Name=MPU_OCTOSPI_P2_IO3
+Added Pin To Net: NetName=MPU_OCTOSPI_P2_NCS Pin=J1-P54
+Added Pin To Net: NetName=MPU_OCTOSPI_P2_NCS Pin=R38-1
+Added Pin To Net: NetName=MPU_OCTOSPI_P2_NCS Pin=U1-G11
+Added Net: Name=MPU_OCTOSPI_P2_NCS
+Added Class: Name=MPU - IO

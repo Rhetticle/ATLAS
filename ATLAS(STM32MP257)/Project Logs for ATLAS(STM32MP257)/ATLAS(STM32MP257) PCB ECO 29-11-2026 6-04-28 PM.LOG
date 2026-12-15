@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=MPU_SDMMC1_D3 Pin=U5-A2
+Removed Pin From Net: NetName=GND Pin=U5-P1
+Added Pin To Net: NetName=ETH_NRST Pin=U1-AB8
+Change Net Color : Old Net Color=RGB(158, 161, 117) New Net Color=RGB(110, 255, 255)

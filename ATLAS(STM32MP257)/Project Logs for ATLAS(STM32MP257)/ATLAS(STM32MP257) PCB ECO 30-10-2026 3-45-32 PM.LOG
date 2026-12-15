@@ -1,0 +1,48 @@
+Added Pin To Net: NetName=MPU_ETH1_CLK125 Pin=R14-1
+Added Pin To Net: NetName=MPU_ETH1_CLK125 Pin=U1-V9
+Added Net: Name=MPU_ETH1_CLK125
+Added Pin To Net: NetName=MPU_ETH1_GTX_CLK Pin=U1-AA12
+Added Pin To Net: NetName=MPU_ETH1_GTX_CLK Pin=U4-24
+Added Net: Name=MPU_ETH1_GTX_CLK
+Added Pin To Net: NetName=MPU_ETH1_MDC Pin=U1-AA15
+Added Pin To Net: NetName=MPU_ETH1_MDC Pin=U4-36
+Added Net: Name=MPU_ETH1_MDC
+Added Pin To Net: NetName=MPU_ETH1_MDIO Pin=R7-1
+Added Pin To Net: NetName=MPU_ETH1_MDIO Pin=U1-V10
+Added Pin To Net: NetName=MPU_ETH1_MDIO Pin=U4-37
+Added Net: Name=MPU_ETH1_MDIO
+Added Pin To Net: NetName=MPU_ETH1_RX_CLK Pin=R9-1
+Added Pin To Net: NetName=MPU_ETH1_RX_CLK Pin=U1-U10
+Added Pin To Net: NetName=MPU_ETH1_RX_CLK Pin=U4-35
+Added Net: Name=MPU_ETH1_RX_CLK
+Added Pin To Net: NetName=MPU_ETH1_RX_CTL Pin=R8-1
+Added Pin To Net: NetName=MPU_ETH1_RX_CTL Pin=U1-W12
+Added Pin To Net: NetName=MPU_ETH1_RX_CTL Pin=U4-33
+Added Net: Name=MPU_ETH1_RX_CTL
+Added Pin To Net: NetName=MPU_ETH1_RXD0 Pin=R15-1
+Added Pin To Net: NetName=MPU_ETH1_RXD0 Pin=U1-W11
+Added Net: Name=MPU_ETH1_RXD0
+Added Pin To Net: NetName=MPU_ETH1_RXD1 Pin=R16-1
+Added Pin To Net: NetName=MPU_ETH1_RXD1 Pin=U1-Y11
+Added Net: Name=MPU_ETH1_RXD1
+Added Pin To Net: NetName=MPU_ETH1_RXD2 Pin=R17-1
+Added Pin To Net: NetName=MPU_ETH1_RXD2 Pin=U1-AA11
+Added Net: Name=MPU_ETH1_RXD2
+Added Pin To Net: NetName=MPU_ETH1_RXD3 Pin=R19-1
+Added Pin To Net: NetName=MPU_ETH1_RXD3 Pin=U1-AB11
+Added Net: Name=MPU_ETH1_RXD3
+Added Pin To Net: NetName=MPU_ETH1_TX_CTL Pin=U1-Y12
+Added Pin To Net: NetName=MPU_ETH1_TX_CTL Pin=U4-25
+Added Net: Name=MPU_ETH1_TX_CTL
+Added Pin To Net: NetName=MPU_ETH1_TXD0 Pin=U1-T10
+Added Pin To Net: NetName=MPU_ETH1_TXD0 Pin=U4-19
+Added Net: Name=MPU_ETH1_TXD0
+Added Pin To Net: NetName=MPU_ETH1_TXD1 Pin=U1-V11
+Added Pin To Net: NetName=MPU_ETH1_TXD1 Pin=U4-20
+Added Net: Name=MPU_ETH1_TXD1
+Added Pin To Net: NetName=MPU_ETH1_TXD2 Pin=U1-U11
+Added Pin To Net: NetName=MPU_ETH1_TXD2 Pin=U4-21
+Added Net: Name=MPU_ETH1_TXD2
+Added Pin To Net: NetName=MPU_ETH1_TXD3 Pin=U1-T11
+Added Pin To Net: NetName=MPU_ETH1_TXD3 Pin=U4-22
+Added Net: Name=MPU_ETH1_TXD3

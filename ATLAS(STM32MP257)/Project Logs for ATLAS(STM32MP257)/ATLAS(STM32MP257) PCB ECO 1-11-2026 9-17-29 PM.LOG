@@ -1,0 +1,126 @@
+Removed Pin From Net: NetName=MPU_SDMMC1_D3 Pin=U5-A2
+Added Component: Designator=R30(RES-0201)
+Added Component: Designator=R31(RES-0201)
+Added Component: Designator=R32(RES-0201)
+Added Component: Designator=R33(RES-0201)
+Added Component: Designator=R34(RES-0201)
+Added Component: Designator=R35(RES-0201)
+Added Component: Designator=R36(RES-0201)
+Added Pin To Net: NetName=GND Pin=J1-315
+Added Pin To Net: NetName=GND Pin=J1-315
+Added Pin To Net: NetName=GND Pin=J1-315
+Added Pin To Net: NetName=GND Pin=J1-315
+Added Pin To Net: NetName=GND Pin=J1-P2
+Added Pin To Net: NetName=GND Pin=J1-P9
+Added Pin To Net: NetName=GND Pin=J1-P12
+Added Pin To Net: NetName=GND Pin=J1-P15
+Added Pin To Net: NetName=GND Pin=J1-P18
+Added Pin To Net: NetName=GND Pin=J1-P32
+Added Pin To Net: NetName=GND Pin=J1-P38
+Added Pin To Net: NetName=GND Pin=J1-P47
+Added Pin To Net: NetName=GND Pin=J1-P50
+Added Pin To Net: NetName=GND Pin=J1-P53
+Added Pin To Net: NetName=GND Pin=J1-P59
+Added Pin To Net: NetName=GND Pin=J1-P68
+Added Pin To Net: NetName=GND Pin=J1-P79
+Added Pin To Net: NetName=GND Pin=J1-P82
+Added Pin To Net: NetName=GND Pin=J1-P85
+Added Pin To Net: NetName=GND Pin=J1-P88
+Added Pin To Net: NetName=GND Pin=J1-P91
+Added Pin To Net: NetName=GND Pin=J1-P94
+Added Pin To Net: NetName=GND Pin=J1-P97
+Added Pin To Net: NetName=GND Pin=J1-P100
+Added Pin To Net: NetName=GND Pin=J1-P103
+Added Pin To Net: NetName=GND Pin=J1-P120
+Added Pin To Net: NetName=GND Pin=J1-P133
+Added Pin To Net: NetName=GND Pin=J1-P142
+Added Pin To Net: NetName=5V Pin=J1-P147
+Added Pin To Net: NetName=5V Pin=J1-P148
+Added Pin To Net: NetName=5V Pin=J1-P149
+Added Pin To Net: NetName=5V Pin=J1-P150
+Added Pin To Net: NetName=5V Pin=J1-P151
+Added Pin To Net: NetName=5V Pin=J1-P152
+Added Pin To Net: NetName=5V Pin=J1-P153
+Added Pin To Net: NetName=5V Pin=J1-P154
+Added Pin To Net: NetName=5V Pin=J1-P155
+Added Pin To Net: NetName=5V Pin=J1-P156
+Added Pin To Net: NetName=GND Pin=J1-S3
+Added Pin To Net: NetName=GND Pin=J1-S10
+Added Pin To Net: NetName=GND Pin=J1-S16
+Added Pin To Net: NetName=GND Pin=J1-S25
+Added Pin To Net: NetName=GND Pin=J1-S34
+Added Pin To Net: NetName=GND Pin=J1-S47
+Added Pin To Net: NetName=GND Pin=J1-S61
+Added Pin To Net: NetName=GND Pin=J1-S64
+Added Pin To Net: NetName=GND Pin=J1-S67
+Added Pin To Net: NetName=GND Pin=J1-S70
+Added Pin To Net: NetName=GND Pin=J1-S73
+Added Pin To Net: NetName=GND Pin=J1-S80
+Added Pin To Net: NetName=GND Pin=J1-S83
+Added Pin To Net: NetName=GND Pin=J1-S86
+Added Pin To Net: NetName=GND Pin=J1-S89
+Added Pin To Net: NetName=GND Pin=J1-S92
+Added Pin To Net: NetName=GND Pin=J1-S101
+Added Pin To Net: NetName=GND Pin=J1-S110
+Added Pin To Net: NetName=GND Pin=J1-S119
+Added Pin To Net: NetName=GND Pin=J1-S124
+Added Pin To Net: NetName=MPU_DSI_D0_P Pin=J1-S125
+Added Pin To Net: NetName=MPU_DSI_D0_N Pin=J1-S126
+Added Pin To Net: NetName=MPU_DSI_D1_P Pin=J1-S128
+Added Pin To Net: NetName=MPU_DSI_D1_N Pin=J1-S129
+Added Pin To Net: NetName=GND Pin=J1-S130
+Added Pin To Net: NetName=MPU_DSI_D2_P Pin=J1-S131
+Added Pin To Net: NetName=MPU_DSI_D2_N Pin=J1-S132
+Added Pin To Net: NetName=MPU_DSI_CK_P Pin=J1-S134
+Added Pin To Net: NetName=MPU_DSI_CK_N Pin=J1-S135
+Added Pin To Net: NetName=GND Pin=J1-S136
+Added Pin To Net: NetName=MPU_DSI_D3_P Pin=J1-S137
+Added Pin To Net: NetName=MPU_DSI_D3_N Pin=J1-S138
+Added Pin To Net: NetName=GND Pin=J1-S143
+Added Pin To Net: NetName=5V Pin=J1-S147
+Added Pin To Net: NetName=GND Pin=J1-S158
+Added Pin To Net: NetName=1V8 Pin=R30-2
+Added Pin To Net: NetName=1V8 Pin=R31-2
+Added Pin To Net: NetName=1V8 Pin=R32-2
+Added Pin To Net: NetName=1V8 Pin=R33-2
+Added Pin To Net: NetName=1V8 Pin=R34-2
+Added Pin To Net: NetName=1V8 Pin=R35-2
+Added Pin To Net: NetName=1V8 Pin=R36-2
+Added Pin To Net: NetName=LCD0_BKLT_EN Pin=J1-S127
+Added Net: Name=LCD0_BKLT_EN
+Added Pin To Net: NetName=LCD0_BKLT_PWM Pin=J1-S141
+Added Net: Name=LCD0_BKLT_PWM
+Added Pin To Net: NetName=LCD0_VDD_EN Pin=J1-S133
+Added Net: Name=LCD0_VDD_EN
+Added Pin To Net: NetName=MPU_DSI_TE Pin=J1-S144
+Added Net: Name=MPU_DSI_TE
+Added Pin To Net: NetName=MPU_SDMMC2_CD# Pin=J1-P35
+Added Pin To Net: NetName=MPU_SDMMC2_CD# Pin=R31-1
+Added Net: Name=MPU_SDMMC2_CD#
+Added Pin To Net: NetName=MPU_SDMMC2_CK Pin=J1-P36
+Added Pin To Net: NetName=MPU_SDMMC2_CK Pin=R30-1
+Added Net: Name=MPU_SDMMC2_CK
+Added Pin To Net: NetName=MPU_SDMMC2_CMD Pin=J1-P34
+Added Pin To Net: NetName=MPU_SDMMC2_CMD Pin=R32-1
+Added Net: Name=MPU_SDMMC2_CMD
+Added Pin To Net: NetName=MPU_SDMMC2_D0 Pin=J1-P39
+Added Pin To Net: NetName=MPU_SDMMC2_D0 Pin=R36-1
+Added Net: Name=MPU_SDMMC2_D0
+Added Pin To Net: NetName=MPU_SDMMC2_D1 Pin=J1-P40
+Added Pin To Net: NetName=MPU_SDMMC2_D1 Pin=R35-1
+Added Net: Name=MPU_SDMMC2_D1
+Added Pin To Net: NetName=MPU_SDMMC2_D2 Pin=J1-P41
+Added Pin To Net: NetName=MPU_SDMMC2_D2 Pin=R34-1
+Added Net: Name=MPU_SDMMC2_D2
+Added Pin To Net: NetName=MPU_SDMMC2_D3 Pin=J1-P42
+Added Pin To Net: NetName=MPU_SDMMC2_D3 Pin=R33-1
+Added Net: Name=MPU_SDMMC2_D3
+Added Pin To Net: NetName=MPU_SDMMC2_PWR_EN Pin=J1-P37
+Added Net: Name=MPU_SDMMC2_PWR_EN
+Added Pin To Net: NetName=MPU_SDMMC2_WP Pin=J1-P33
+Added Net: Name=MPU_SDMMC2_WP
+Added Class: Name=SMARC Pinout-2
+Added Member To Class: ClassName=EMMC Member=Component C174 100nF
+Added Member To Class: ClassName=EMMC Member=Component C175 100nF
+Added Member To Class: ClassName=EMMC Member=Component C176 100nF
+Added Member To Class: ClassName=EMMC Member=Component R27 4k7

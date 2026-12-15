@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=ETH_PHY_LED2# Pin=R10-1
+Removed Pin From Net: NetName=ETH_PHY_LED1# Pin=R11-1
+Removed Pin From Net: NetName=GND Pin=R12-1
+Change Component Designator: OldDesignator=C? NewDesignator=C193
+Added Pin To Net: NetName=ETH1V8 Pin=R12-1
+Added Pin To Net: NetName=ETH_PHY_INT Pin=U1-AA8

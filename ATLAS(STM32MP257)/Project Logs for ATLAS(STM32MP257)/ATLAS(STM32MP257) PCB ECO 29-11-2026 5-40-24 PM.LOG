@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=MPU_SDMMC1_D3 Pin=U5-A2
+Removed Pin From Net: NetName=GND Pin=U5-P1
+Added Component: Designator=LED1(0603 LED)
+Added Component: Designator=R49(RES-0603)
+Added Pin To Net: NetName=GND Pin=LED1-2
+Added Pin To Net: NetName=3V3 Pin=R49-2
+Added Pin To Net: NetName=NetLED1_1 Pin=LED1-1
+Added Pin To Net: NetName=NetLED1_1 Pin=R49-1
+Added Net: Name=NetLED1_1
+Added Member To Class: ClassName=PMIC LDO+CTRL Member=Component LED1 0603 LED
+Added Member To Class: ClassName=PMIC LDO+CTRL Member=Component R49 100R

@@ -1,0 +1,346 @@
+Added Component: Designator=C49(CAP-0603)
+Added Component: Designator=C50(CAP-0603)
+Added Component: Designator=C51(CAP-0603)
+Added Component: Designator=C52(CAP-0201)
+Added Component: Designator=C53(CAP-0201)
+Added Component: Designator=C54(CAP-0201)
+Added Component: Designator=C55(CAP-0201)
+Added Component: Designator=C56(CAP-0201)
+Added Component: Designator=C57(CAP-0201)
+Added Component: Designator=C58(CAP-0603)
+Added Component: Designator=C59(CAP-0603)
+Added Component: Designator=C60(CAP-0603)
+Added Component: Designator=C61(CAP-0201)
+Added Component: Designator=C62(CAP-0201)
+Added Component: Designator=C63(CAP-0201)
+Added Component: Designator=C64(CAP-0201)
+Added Component: Designator=C65(CAP-0201)
+Added Component: Designator=C66(CAP-0201)
+Added Component: Designator=C67(CAP-0201)
+Added Component: Designator=C68(CAP-0603)
+Added Component: Designator=C69(CAP-0603)
+Added Component: Designator=C70(CAP-0603)
+Added Component: Designator=C71(CAP-0201)
+Added Component: Designator=C72(CAP-0201)
+Added Component: Designator=C73(CAP-0201)
+Added Component: Designator=C74(CAP-0201)
+Added Component: Designator=C75(CAP-0201)
+Added Component: Designator=C76(CAP-0201)
+Added Component: Designator=C77(CAP-0201)
+Added Component: Designator=C78(CAP-0603)
+Added Component: Designator=C79(CAP-0603)
+Added Component: Designator=C80(CAP-0603)
+Added Component: Designator=C81(CAP-0201)
+Added Component: Designator=C82(CAP-0201)
+Added Component: Designator=C83(CAP-0201)
+Added Component: Designator=C84(CAP-0201)
+Added Component: Designator=C85(CAP-0201)
+Added Component: Designator=C86(CAP-0603)
+Added Component: Designator=C87(CAP-0201)
+Added Component: Designator=C88(CAP-0201)
+Added Component: Designator=C89(CAP-0201)
+Added Component: Designator=C90(CAP-0201)
+Added Component: Designator=C91(CAP-0201)
+Added Component: Designator=C92(CAP-0201)
+Added Component: Designator=C93(CAP-0201)
+Added Component: Designator=C94(CAP-0201)
+Added Component: Designator=C95(CAP-0201)
+Added Component: Designator=C96(CAP-0201)
+Added Component: Designator=C97(CAP-0201)
+Added Component: Designator=C98(CAP-0201)
+Added Component: Designator=C99(CAP-0603)
+Added Component: Designator=C100(CAP-0201)
+Added Component: Designator=C101(CAP-0201)
+Added Component: Designator=C102(CAP-0603)
+Added Component: Designator=C103(CAP-0603)
+Added Component: Designator=C104(CAP-0201)
+Added Component: Designator=C105(CAP-0201)
+Added Component: Designator=C106(CAP-0201)
+Added Component: Designator=C107(CAP-0201)
+Added Component: Designator=C108(CAP-0201)
+Added Component: Designator=C109(CAP-0201)
+Added Component: Designator=C110(CAP-0201)
+Added Component: Designator=C111(CAP-0201)
+Added Component: Designator=C112(CAP-0201)
+Added Component: Designator=C113(CAP-0201)
+Added Component: Designator=C114(CAP-0201)
+Added Component: Designator=C115(CAP-0603)
+Added Component: Designator=C116(CAP-0201)
+Added Component: Designator=C117(CAP-0201)
+Added Component: Designator=C118(CAP-0201)
+Added Component: Designator=C119(CAP-0201)
+Added Component: Designator=C120(CAP-0201)
+Added Component: Designator=C121(CAP-0201)
+Added Component: Designator=C122(CAP-0201)
+Added Component: Designator=C123(CAP-0201)
+Added Component: Designator=C124(CAP-0201)
+Added Component: Designator=C125(CAP-0603)
+Added Pin To Net: NetName=GND Pin=C49-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C49-2
+Added Pin To Net: NetName=GND Pin=C50-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C50-2
+Added Pin To Net: NetName=GND Pin=C51-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C51-2
+Added Pin To Net: NetName=GND Pin=C52-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C52-2
+Added Pin To Net: NetName=GND Pin=C53-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C53-2
+Added Pin To Net: NetName=GND Pin=C54-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C54-2
+Added Pin To Net: NetName=GND Pin=C55-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C55-2
+Added Pin To Net: NetName=GND Pin=C56-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C56-2
+Added Pin To Net: NetName=GND Pin=C57-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C57-2
+Added Pin To Net: NetName=GND Pin=C58-1
+Added Pin To Net: NetName=VDD_CORE Pin=C58-2
+Added Pin To Net: NetName=GND Pin=C59-1
+Added Pin To Net: NetName=VDD_CORE Pin=C59-2
+Added Pin To Net: NetName=GND Pin=C60-1
+Added Pin To Net: NetName=VDD_CORE Pin=C60-2
+Added Pin To Net: NetName=GND Pin=C61-1
+Added Pin To Net: NetName=VDD_CORE Pin=C61-2
+Added Pin To Net: NetName=GND Pin=C62-1
+Added Pin To Net: NetName=VDD_CORE Pin=C62-2
+Added Pin To Net: NetName=GND Pin=C63-1
+Added Pin To Net: NetName=VDD_CORE Pin=C63-2
+Added Pin To Net: NetName=GND Pin=C64-1
+Added Pin To Net: NetName=VDD_CORE Pin=C64-2
+Added Pin To Net: NetName=GND Pin=C65-1
+Added Pin To Net: NetName=VDD_CORE Pin=C65-2
+Added Pin To Net: NetName=GND Pin=C66-1
+Added Pin To Net: NetName=VDD_CORE Pin=C66-2
+Added Pin To Net: NetName=GND Pin=C67-1
+Added Pin To Net: NetName=VDD_CORE Pin=C67-2
+Added Pin To Net: NetName=GND Pin=C68-1
+Added Pin To Net: NetName=VDD_CPU Pin=C68-2
+Added Pin To Net: NetName=GND Pin=C69-1
+Added Pin To Net: NetName=VDD_CPU Pin=C69-2
+Added Pin To Net: NetName=GND Pin=C70-1
+Added Pin To Net: NetName=VDD_CPU Pin=C70-2
+Added Pin To Net: NetName=GND Pin=C71-1
+Added Pin To Net: NetName=VDD_CPU Pin=C71-2
+Added Pin To Net: NetName=GND Pin=C72-1
+Added Pin To Net: NetName=VDD_CPU Pin=C72-2
+Added Pin To Net: NetName=GND Pin=C73-1
+Added Pin To Net: NetName=VDD_CPU Pin=C73-2
+Added Pin To Net: NetName=GND Pin=C74-1
+Added Pin To Net: NetName=VDD_CPU Pin=C74-2
+Added Pin To Net: NetName=GND Pin=C75-1
+Added Pin To Net: NetName=VDD_CPU Pin=C75-2
+Added Pin To Net: NetName=GND Pin=C76-1
+Added Pin To Net: NetName=VDD_CPU Pin=C76-2
+Added Pin To Net: NetName=GND Pin=C77-1
+Added Pin To Net: NetName=VDD_CPU Pin=C77-2
+Added Pin To Net: NetName=GND Pin=C78-1
+Added Pin To Net: NetName=VDD_GPU Pin=C78-2
+Added Pin To Net: NetName=GND Pin=C79-1
+Added Pin To Net: NetName=VDD_GPU Pin=C79-2
+Added Pin To Net: NetName=GND Pin=C80-1
+Added Pin To Net: NetName=VDD_GPU Pin=C80-2
+Added Pin To Net: NetName=GND Pin=C81-1
+Added Pin To Net: NetName=VDD_GPU Pin=C81-2
+Added Pin To Net: NetName=GND Pin=C82-1
+Added Pin To Net: NetName=VDD_GPU Pin=C82-2
+Added Pin To Net: NetName=GND Pin=C83-1
+Added Pin To Net: NetName=VDD_GPU Pin=C83-2
+Added Pin To Net: NetName=GND Pin=C84-1
+Added Pin To Net: NetName=VDD_GPU Pin=C84-2
+Added Pin To Net: NetName=GND Pin=C85-1
+Added Pin To Net: NetName=VDD_GPU Pin=C85-2
+Added Pin To Net: NetName=GND Pin=C86-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C86-2
+Added Pin To Net: NetName=GND Pin=C87-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C87-2
+Added Pin To Net: NetName=GND Pin=C88-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C88-2
+Added Pin To Net: NetName=GND Pin=C89-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C89-2
+Added Pin To Net: NetName=GND Pin=C90-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C90-2
+Added Pin To Net: NetName=GND Pin=C91-1
+Added Pin To Net: NetName=VDD_DDR Pin=C91-2
+Added Pin To Net: NetName=GND Pin=C92-1
+Added Pin To Net: NetName=VDD_DDR Pin=C92-2
+Added Pin To Net: NetName=GND Pin=C93-1
+Added Pin To Net: NetName=VDD_DDR Pin=C93-2
+Added Pin To Net: NetName=GND Pin=C94-1
+Added Pin To Net: NetName=VDD_DDR Pin=C94-2
+Added Pin To Net: NetName=GND Pin=C95-1
+Added Pin To Net: NetName=VDD_DDR Pin=C95-2
+Added Pin To Net: NetName=GND Pin=C96-1
+Added Pin To Net: NetName=VDD_DDR Pin=C96-2
+Added Pin To Net: NetName=GND Pin=C97-1
+Added Pin To Net: NetName=VDD_DDR Pin=C97-2
+Added Pin To Net: NetName=GND Pin=C98-1
+Added Pin To Net: NetName=VDD_DDR Pin=C98-2
+Added Pin To Net: NetName=GND Pin=C99-1
+Added Pin To Net: NetName=GND Pin=C100-1
+Added Pin To Net: NetName=VDD_3V3USB Pin=C100-2
+Added Pin To Net: NetName=GND Pin=C101-1
+Added Pin To Net: NetName=VDD_3V3USB Pin=C101-2
+Added Pin To Net: NetName=GND Pin=C102-1
+Added Pin To Net: NetName=1V8 Pin=C102-2
+Added Pin To Net: NetName=GND Pin=C103-1
+Added Pin To Net: NetName=1V8 Pin=C103-2
+Added Pin To Net: NetName=GND Pin=C104-1
+Added Pin To Net: NetName=1V8 Pin=C104-2
+Added Pin To Net: NetName=GND Pin=C105-1
+Added Pin To Net: NetName=1V8 Pin=C105-2
+Added Pin To Net: NetName=GND Pin=C106-1
+Added Pin To Net: NetName=1V8 Pin=C106-2
+Added Pin To Net: NetName=GND Pin=C107-1
+Added Pin To Net: NetName=1V8 Pin=C107-2
+Added Pin To Net: NetName=GND Pin=C108-1
+Added Pin To Net: NetName=1V8 Pin=C108-2
+Added Pin To Net: NetName=GND Pin=C109-1
+Added Pin To Net: NetName=1V8 Pin=C109-2
+Added Pin To Net: NetName=GND Pin=C110-1
+Added Pin To Net: NetName=1V8 Pin=C110-2
+Added Pin To Net: NetName=GND Pin=C111-1
+Added Pin To Net: NetName=1V8 Pin=C111-2
+Added Pin To Net: NetName=GND Pin=C112-1
+Added Pin To Net: NetName=1V8 Pin=C112-2
+Added Pin To Net: NetName=GND Pin=C113-1
+Added Pin To Net: NetName=1V8 Pin=C113-2
+Added Pin To Net: NetName=GND Pin=C114-1
+Added Pin To Net: NetName=1V8 Pin=C114-2
+Added Pin To Net: NetName=GND Pin=C115-1
+Added Pin To Net: NetName=VDD_CORE Pin=C115-2
+Added Pin To Net: NetName=GND Pin=C116-1
+Added Pin To Net: NetName=VDD_CORE Pin=C116-2
+Added Pin To Net: NetName=GND Pin=C117-1
+Added Pin To Net: NetName=VDD_CORE Pin=C117-2
+Added Pin To Net: NetName=GND Pin=C118-1
+Added Pin To Net: NetName=VDD_CORE Pin=C118-2
+Added Pin To Net: NetName=GND Pin=C119-1
+Added Pin To Net: NetName=VDD_CORE Pin=C119-2
+Added Pin To Net: NetName=GND Pin=C120-1
+Added Pin To Net: NetName=VDD_CORE Pin=C120-2
+Added Pin To Net: NetName=GND Pin=C121-1
+Added Pin To Net: NetName=VDD_SDCARD_IO Pin=C121-2
+Added Pin To Net: NetName=GND Pin=C122-1
+Added Pin To Net: NetName=1V8 Pin=C122-2
+Added Pin To Net: NetName=GND Pin=C123-1
+Added Pin To Net: NetName=GND Pin=C124-1
+Added Pin To Net: NetName=VDD_IO1 Pin=C124-2
+Added Pin To Net: NetName=GND Pin=C125-1
+Added Pin To Net: NetName=GND Pin=U1-A1
+Added Pin To Net: NetName=GND Pin=U1-A22
+Added Pin To Net: NetName=GND Pin=U1-AB1
+Added Pin To Net: NetName=GND Pin=U1-AB22
+Added Pin To Net: NetName=1V8 Pin=U1-C4
+Added Pin To Net: NetName=1V8 Pin=U1-C7
+Added Pin To Net: NetName=VDD_CORE Pin=U1-D5
+Added Pin To Net: NetName=GND Pin=U1-E5
+Added Pin To Net: NetName=1V8 Pin=U1-F6
+Added Pin To Net: NetName=VDD_CORE Pin=U1-F7
+Added Pin To Net: NetName=VDD_IO1 Pin=U1-F8
+Added Pin To Net: NetName=VDD_IO1 Pin=U1-F9
+Added Pin To Net: NetName=1V8 Pin=U1-F10
+Added Pin To Net: NetName=GND Pin=U1-G6
+Added Pin To Net: NetName=VDD_CORE Pin=U1-G7
+Added Pin To Net: NetName=VDD_IO1 Pin=U1-G8
+Added Pin To Net: NetName=VDD_IO1 Pin=U1-G9
+Added Pin To Net: NetName=VDD_SDCARD_IO Pin=U1-G10
+Added Pin To Net: NetName=1V8 Pin=U1-G17
+Added Pin To Net: NetName=VDD_CORE Pin=U1-H7
+Added Pin To Net: NetName=GND Pin=U1-H8
+Added Pin To Net: NetName=VDD_CORE Pin=U1-H9
+Added Pin To Net: NetName=GND Pin=U1-H10
+Added Pin To Net: NetName=VDD_CPU Pin=U1-H11
+Added Pin To Net: NetName=GND Pin=U1-H12
+Added Pin To Net: NetName=VDD_CPU Pin=U1-H13
+Added Pin To Net: NetName=GND Pin=U1-H14
+Added Pin To Net: NetName=VDD_CPU Pin=U1-H15
+Added Pin To Net: NetName=GND Pin=U1-H16
+Added Pin To Net: NetName=VDD_CORE Pin=U1-J8
+Added Pin To Net: NetName=GND Pin=U1-J9
+Added Pin To Net: NetName=VDD_CORE Pin=U1-J10
+Added Pin To Net: NetName=GND Pin=U1-J11
+Added Pin To Net: NetName=VDD_CPU Pin=U1-J12
+Added Pin To Net: NetName=GND Pin=U1-J13
+Added Pin To Net: NetName=VDD_CPU Pin=U1-J14
+Added Pin To Net: NetName=GND Pin=U1-J15
+Added Pin To Net: NetName=1V8 Pin=U1-J16
+Added Pin To Net: NetName=1V8 Pin=U1-K8
+Added Pin To Net: NetName=VDD_CORE Pin=U1-K9
+Added Pin To Net: NetName=GND Pin=U1-K10
+Added Pin To Net: NetName=VDD_CORE Pin=U1-K11
+Added Pin To Net: NetName=GND Pin=U1-K12
+Added Pin To Net: NetName=VDD_CPU Pin=U1-K13
+Added Pin To Net: NetName=GND Pin=U1-K14
+Added Pin To Net: NetName=VDD_DDR Pin=U1-K15
+Added Pin To Net: NetName=1V8 Pin=U1-L8
+Added Pin To Net: NetName=GND Pin=U1-L9
+Added Pin To Net: NetName=VDD_CORE Pin=U1-L10
+Added Pin To Net: NetName=GND Pin=U1-L11
+Added Pin To Net: NetName=VDD_CPU Pin=U1-L12
+Added Pin To Net: NetName=GND Pin=U1-L13
+Added Pin To Net: NetName=VDD_DDR Pin=U1-L14
+Added Pin To Net: NetName=GND Pin=U1-L15
+Added Pin To Net: NetName=VDD_DDR Pin=U1-L16
+Added Pin To Net: NetName=GND Pin=U1-M7
+Added Pin To Net: NetName=VDD_IO1 Pin=U1-M9
+Added Pin To Net: NetName=GND Pin=U1-M10
+Added Pin To Net: NetName=VDD_GPU Pin=U1-M11
+Added Pin To Net: NetName=GND Pin=U1-M12
+Added Pin To Net: NetName=VDD_GPU Pin=U1-M13
+Added Pin To Net: NetName=GND Pin=U1-M14
+Added Pin To Net: NetName=VDD_DDR Pin=U1-M15
+Added Pin To Net: NetName=GND Pin=U1-M20
+Added Pin To Net: NetName=GND Pin=U1-N7
+Added Pin To Net: NetName=VDD_IO1 Pin=U1-N8
+Added Pin To Net: NetName=GND Pin=U1-N9
+Added Pin To Net: NetName=VDD_GPU Pin=U1-N10
+Added Pin To Net: NetName=GND Pin=U1-N11
+Added Pin To Net: NetName=VDD_GPU Pin=U1-N12
+Added Pin To Net: NetName=GND Pin=U1-N13
+Added Pin To Net: NetName=VDD_DDR Pin=U1-N14
+Added Pin To Net: NetName=GND Pin=U1-N15
+Added Pin To Net: NetName=VDD_IO1 Pin=U1-P7
+Added Pin To Net: NetName=GND Pin=U1-P8
+Added Pin To Net: NetName=VDD_IO1 Pin=U1-P9
+Added Pin To Net: NetName=GND Pin=U1-P10
+Added Pin To Net: NetName=VDD_IO1 Pin=U1-P11
+Added Pin To Net: NetName=GND Pin=U1-P12
+Added Pin To Net: NetName=VDD_GPU Pin=U1-P13
+Added Pin To Net: NetName=GND Pin=U1-P14
+Added Pin To Net: NetName=VDD_DDR Pin=U1-P15
+Added Pin To Net: NetName=VDD_IO1 Pin=U1-R8
+Added Pin To Net: NetName=GND Pin=U1-R9
+Added Pin To Net: NetName=VDD_IO1 Pin=U1-R10
+Added Pin To Net: NetName=GND Pin=U1-R11
+Added Pin To Net: NetName=GND Pin=U1-R13
+Added Pin To Net: NetName=VDD_DDR Pin=U1-R14
+Added Pin To Net: NetName=GND Pin=U1-R15
+Added Pin To Net: NetName=VDD_DDR Pin=U1-R16
+Added Pin To Net: NetName=GND Pin=U1-T4
+Added Pin To Net: NetName=VDD_3V3USB Pin=U1-T16
+Added Pin To Net: NetName=GND Pin=U1-U6
+Added Pin To Net: NetName=GND Pin=U1-U7
+Added Pin To Net: NetName=1V8 Pin=U1-U17
+Added Pin To Net: NetName=1V8 Pin=U1-V7
+Added Pin To Net: NetName=VDD_CORE Pin=U1-V19
+Added Pin To Net: NetName=1V8 Pin=U1-W5
+Added Pin To Net: NetName=GND Pin=U1-W8
+Added Pin To Net: NetName=GND Pin=U1-W16
+Added Pin To Net: NetName=1V8 Pin=U1-W18
+Added Pin To Net: NetName=GND Pin=U1-W19
+Added Pin To Net: NetName=1V8 Pin=U1-Y5
+Added Pin To Net: NetName=VDD_3V3USB Pin=U1-Y16
+Added Pin To Net: NetName=VDD_CORE Pin=U1-Y19
+Change Net Name : Old Net Name=VDD_IO1 New Net Name=VDDIO
+Added Pin To Net: NetName=NetC125_2 Pin=C125-2
+Added Pin To Net: NetName=NetC125_2 Pin=U1-M8
+Added Net: Name=NetC125_2
+Added Pin To Net: NetName=VDDA1V8_AON Pin=C99-2
+Added Pin To Net: NetName=VDDA1V8_AON Pin=C123-2
+Added Pin To Net: NetName=VDDA1V8_AON Pin=U1-R7
+Added Pin To Net: NetName=VDDA1V8_AON Pin=U2-14
+Added Net: Name=VDDA1V8_AON
+Added Class: Name=MPU - PWR
+Added Member To Class: ClassName=PMIC Buck Member=Component C99 10uF
+Added Rule: Name=Schematic Supply Nets_14
+Added Rule: Name=Schematic Supply Nets_15

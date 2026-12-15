@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=GND Pin=R47-1
+Removed Pin From Net: NetName=GND Pin=R48-1
+Change Component Comment : Designator=C171 Old Comment=10pF New Comment=18pF
+Change Component Comment : Designator=C172 Old Comment=10pF New Comment=18pF
+Added Pin To Net: NetName=1V8 Pin=R47-1
+Added Pin To Net: NetName=1V8 Pin=R48-1

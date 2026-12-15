@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [ATLAS(STM32MP257).PrjPcb]
+   Generated File[ATLAS(STM32MP257)-Plated.TXT]
+   Generated File[ATLAS(STM32MP257).LDP]
+   Generated File[ATLAS(STM32MP257).DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 7:30:09 PM On 30/11/2026

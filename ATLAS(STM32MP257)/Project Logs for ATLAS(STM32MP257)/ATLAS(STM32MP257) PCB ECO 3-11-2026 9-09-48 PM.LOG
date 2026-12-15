@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=GND Pin=C48-1
+Removed Pin From Net: NetName=GND Pin=SW1-1
+Removed Pin From Net: NetName=GND Pin=SW1-2
+Removed Member From Class: ClassName=PMIC LDO+CTRL Member=C48
+Removed Member From Class: ClassName=PMIC LDO+CTRL Member=SW1

@@ -1,0 +1,6 @@
+Added Pin To Net: NetName=MPU_SDMMC2_CK Pin=U1-A20
+Added Pin To Net: NetName=MPU_SDMMC2_D0 Pin=U1-B19
+Added Pin To Net: NetName=MPU_SDMMC2_D2 Pin=U1-C18
+Added Pin To Net: NetName=MPU_SDMMC2_D3 Pin=U1-C19
+Added Pin To Net: NetName=MPU_SDMMC2_D1 Pin=U1-E17
+Added Pin To Net: NetName=MPU_SDMMC2_CMD Pin=U1-F17

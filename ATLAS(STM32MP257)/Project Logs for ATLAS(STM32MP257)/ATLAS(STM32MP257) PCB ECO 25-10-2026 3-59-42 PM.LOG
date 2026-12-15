@@ -1,0 +1,34 @@
+Removed Pin From Net: NetName=VDD_SDCARD Pin=C45-1
+Removed Pin From Net: NetName=GND Pin=C45-2
+Removed Pin From Net: NetName=VDD_SDCARD_IO Pin=C47-1
+Removed Pin From Net: NetName=GND Pin=C47-2
+Change Component Footprint: Designator=C1 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C6 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C11 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C16 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C21 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C22 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C27 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C33 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C38 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C39 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C40 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C41 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C42 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C43 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C44 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C45 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C46 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=C47 Old Footprint=CAP-0805 New Footprint=CAP-0603
+Change Component Footprint: Designator=R1 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Footprint: Designator=R2 Old Footprint=RES-0603 New Footprint=RES-0402
+Change Component Comment : Designator=C40 Old Comment=4u7F New Comment=10uF
+Change Component Comment : Designator=C41 Old Comment=4u7F New Comment=10uF
+Change Component Comment : Designator=C42 Old Comment=4u7F New Comment=10uF
+Change Component Comment : Designator=C43 Old Comment=4u7F New Comment=10uF
+Change Component Comment : Designator=C45 Old Comment=4u7F New Comment=10uF
+Change Component Comment : Designator=C47 Old Comment=4u7F New Comment=10uF
+Added Pin To Net: NetName=GND Pin=C45-1
+Added Pin To Net: NetName=VDD_SDCARD Pin=C45-2
+Added Pin To Net: NetName=GND Pin=C47-1
+Added Pin To Net: NetName=VDD_SDCARD_IO Pin=C47-2

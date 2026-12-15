@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=GND Pin=R46-1
+Removed Pin From Net: NetName=GND Pin=U1-V6
+Added Pin To Net: NetName=1V8 Pin=R46-1
+Change Net Name : Old Net Name=NetR46_2 New Net Name=MPU_BOOT3

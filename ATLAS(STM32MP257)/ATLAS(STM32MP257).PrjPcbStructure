@@ -1,0 +1,14 @@
+Record=TopLevelDocument|FileName=DDR - IO.SchDoc|SheetNumber=8
+Record=NoMainPathDocument|SourceDocument=DDR - IO.SchDoc|FileName=DDR - PWR.SchDoc|SheetNumber=7
+Record=NoMainPathDocument|SourceDocument=DDR - IO.SchDoc|FileName=EMMC.SchDoc|SheetNumber=13
+Record=NoMainPathDocument|SourceDocument=DDR - IO.SchDoc|FileName=Ethernet.SchDoc|SheetNumber=12
+Record=NoMainPathDocument|SourceDocument=DDR - IO.SchDoc|FileName=Level Shifting.SchDoc|SheetNumber=14
+Record=NoMainPathDocument|SourceDocument=DDR - IO.SchDoc|FileName=MPU - DDR.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=DDR - IO.SchDoc|FileName=MPU - GND.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=DDR - IO.SchDoc|FileName=MPU - IO.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=DDR - IO.SchDoc|FileName=MPU - PWR.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=DDR - IO.SchDoc|FileName=PMIC Buck.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=DDR - IO.SchDoc|FileName=PMIC LDO+CTRL.SchDoc|SheetNumber=6
+Record=NoMainPathDocument|SourceDocument=DDR - IO.SchDoc|FileName=SMARC Pinout-1.SchDoc|SheetNumber=9
+Record=NoMainPathDocument|SourceDocument=DDR - IO.SchDoc|FileName=SMARC Pinout-2.SchDoc|SheetNumber=10
+Record=NoMainPathDocument|SourceDocument=DDR - IO.SchDoc|FileName=SMARC Pinout-3.SchDoc|SheetNumber=11
