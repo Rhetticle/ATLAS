@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=ETH1V15 Pin=C34-2
+Removed Pin From Net: NetName=ETH1V15 Pin=C35-2
+Removed Pin From Net: NetName=ETH1V15 Pin=C36-2
+Removed Pin From Net: NetName=ETH1V15 Pin=C37-2
+Removed Pin From Net: NetName=ETH1V15 Pin=L7-2
+Removed Pin From Net: NetName=ETH1V15 Pin=U2-53
+Added Pin To Net: NetName=ETH1V8 Pin=C34-2
+Added Pin To Net: NetName=ETH1V8 Pin=C35-2
+Added Pin To Net: NetName=ETH1V8 Pin=C36-2
+Added Pin To Net: NetName=ETH1V8 Pin=C37-2
+Added Pin To Net: NetName=ETH1V15 Pin=C186-2
+Added Pin To Net: NetName=ETH1V8 Pin=L7-2
+Added Pin To Net: NetName=ETH1V15 Pin=U2-16
+Added Pin To Net: NetName=ETH1V8 Pin=U2-53
+Change Net Name : Old Net Name=ETH1V15 New Net Name=ETH1V2
+Added Rule: Name=Schematic Supply Nets_1

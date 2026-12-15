@@ -1,0 +1,13 @@
+Added Component: Designator=R37(RES-0201)
+Added Pin To Net: NetName=1V8 Pin=R37-2
+Added Pin To Net: NetName=MPU_SPI4_CK Pin=J1-P44
+Added Net: Name=MPU_SPI4_CK
+Added Pin To Net: NetName=MPU_SPI4_CS# Pin=J1-P43
+Added Pin To Net: NetName=MPU_SPI4_CS# Pin=R37-1
+Added Net: Name=MPU_SPI4_CS#
+Added Pin To Net: NetName=MPU_SPI4_MISO Pin=J1-P45
+Added Net: Name=MPU_SPI4_MISO
+Added Pin To Net: NetName=MPU_SPI4_MOSI Pin=J1-P46
+Added Net: Name=MPU_SPI4_MOSI
+Added Member To Class: ClassName=SMARC Pinout-2 Member=Component R37 4k7
+Added Member To Class: ClassName=MPU - DDR Member=Component U1 STM32MP257FAI3

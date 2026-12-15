@@ -1,0 +1,4 @@
+Added Pin To Net: NetName=MPU_SPI4_MOSI Pin=U1-A15
+Added Pin To Net: NetName=MPU_SPI4_CK Pin=U1-A19
+Added Pin To Net: NetName=MPU_SPI4_CS# Pin=U1-B15
+Added Pin To Net: NetName=MPU_SPI4_MISO Pin=U1-D18

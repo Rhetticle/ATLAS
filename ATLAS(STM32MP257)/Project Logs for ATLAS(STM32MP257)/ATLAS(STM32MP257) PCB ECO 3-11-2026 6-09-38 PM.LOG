@@ -1,0 +1,33 @@
+Added Component: Designator=R42(RES-0201)
+Added Component: Designator=R43(RES-0201)
+Added Pin To Net: NetName=GND Pin=C48-1
+Added Pin To Net: NetName=VDDIO Pin=R42-2
+Added Pin To Net: NetName=GND Pin=SW1-1
+Added Pin To Net: NetName=GND Pin=SW1-2
+Added Pin To Net: NetName=MPU_NRST Pin=U2-31
+Added Pin To Net: NetName=MPU_CPU_PWR_ON Pin=R43-2
+Added Net: Name=MPU_CPU_PWR_ON
+Added Pin To Net: NetName=MPU_I2C1_SCL Pin=J1-P121
+Added Pin To Net: NetName=MPU_I2C1_SCL Pin=R2-1
+Added Pin To Net: NetName=MPU_I2C1_SCL Pin=U1-K5
+Added Pin To Net: NetName=MPU_I2C1_SCL Pin=U2-33
+Added Net: Name=MPU_I2C1_SCL
+Added Pin To Net: NetName=MPU_I2C1_SDA Pin=J1-P122
+Added Pin To Net: NetName=MPU_I2C1_SDA Pin=R1-1
+Added Pin To Net: NetName=MPU_I2C1_SDA Pin=U1-H6
+Added Pin To Net: NetName=MPU_I2C1_SDA Pin=U2-34
+Added Net: Name=MPU_I2C1_SDA
+Added Pin To Net: NetName=MPU_NRSTC1MS Pin=R42-1
+Added Pin To Net: NetName=MPU_NRSTC1MS Pin=R43-1
+Added Pin To Net: NetName=MPU_NRSTC1MS Pin=U1-T3
+Added Pin To Net: NetName=MPU_NRSTC1MS Pin=U2-54
+Added Net: Name=MPU_NRSTC1MS
+Added Pin To Net: NetName=MPU_PWR_CPU_ON Pin=U2-55
+Added Net: Name=MPU_PWR_CPU_ON
+Added Pin To Net: NetName=MPU_PWR_ON Pin=U2-56
+Added Net: Name=MPU_PWR_ON
+Added Pin To Net: NetName=MPU_WAKEUPn Pin=U1-P6
+Added Pin To Net: NetName=MPU_WAKEUPn Pin=U2-30
+Added Net: Name=MPU_WAKEUPn
+Added Member To Class: ClassName=MPU - DDR Member=Component R42 10k
+Added Member To Class: ClassName=MPU - DDR Member=Component R43 10k

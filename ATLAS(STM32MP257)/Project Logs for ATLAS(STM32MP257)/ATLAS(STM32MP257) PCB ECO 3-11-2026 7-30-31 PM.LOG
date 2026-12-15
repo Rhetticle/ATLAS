@@ -1,0 +1,67 @@
+Added Component: Designator=C187(CAP-0201)
+Added Component: Designator=C188(CAP-0201)
+Added Component: Designator=C189(CAP-0402)
+Added Component: Designator=C190(CAP-0402)
+Added Component: Designator=R44(RES-0201)
+Added Component: Designator=R45(RES-0201)
+Added Component: Designator=R46(RES-0201)
+Added Component: Designator=R47(RES-0201)
+Added Component: Designator=R48(RES-0201)
+Added Component: Designator=R49(RES-0201)
+Added Component: Designator=Y2(FP-ABM10W-MFG)
+Added Pin To Net: NetName=GND Pin=C187-1
+Added Pin To Net: NetName=VDD_CORE Pin=C187-2
+Added Pin To Net: NetName=GND Pin=C188-1
+Added Pin To Net: NetName=VDD_GPU Pin=C188-2
+Added Pin To Net: NetName=GND Pin=C189-1
+Added Pin To Net: NetName=GND Pin=C190-1
+Added Pin To Net: NetName=GND Pin=R44-2
+Added Pin To Net: NetName=GND Pin=R45-1
+Added Pin To Net: NetName=GND Pin=R46-1
+Added Pin To Net: NetName=1V8 Pin=R47-2
+Added Pin To Net: NetName=GND Pin=R48-1
+Added Pin To Net: NetName=GND Pin=R49-1
+Added Pin To Net: NetName=VDD_GPU Pin=U1-R12
+Added Pin To Net: NetName=VDDA1V8_AON Pin=U1-T7
+Added Pin To Net: NetName=GND Pin=Y2-2
+Added Pin To Net: NetName=GND Pin=Y2-4
+Added Pin To Net: NetName=MPU_BOOT0 Pin=J1-P123
+Added Pin To Net: NetName=MPU_BOOT0 Pin=R48-2
+Added Pin To Net: NetName=MPU_BOOT0 Pin=U1-R4
+Added Net: Name=MPU_BOOT0
+Added Pin To Net: NetName=MPU_BOOT1 Pin=J1-P124
+Added Pin To Net: NetName=MPU_BOOT1 Pin=R47-1
+Added Pin To Net: NetName=MPU_BOOT1 Pin=U1-R3
+Added Net: Name=MPU_BOOT1
+Added Pin To Net: NetName=MPU_BOOT2 Pin=J1-P125
+Added Pin To Net: NetName=MPU_BOOT2 Pin=R49-2
+Added Pin To Net: NetName=MPU_BOOT2 Pin=U1-T2
+Added Net: Name=MPU_BOOT2
+Added Pin To Net: NetName=NetC189_2 Pin=C189-2
+Added Pin To Net: NetName=NetC189_2 Pin=U1-V3
+Added Pin To Net: NetName=NetC189_2 Pin=Y2-1
+Added Net: Name=NetC189_2
+Added Pin To Net: NetName=NetC190_2 Pin=C190-2
+Added Pin To Net: NetName=NetC190_2 Pin=U1-V2
+Added Pin To Net: NetName=NetC190_2 Pin=Y2-3
+Added Net: Name=NetC190_2
+Added Pin To Net: NetName=NetR44_1 Pin=R44-1
+Added Pin To Net: NetName=NetR44_1 Pin=U1-V17
+Added Net: Name=NetR44_1
+Added Pin To Net: NetName=NetR45_2 Pin=R45-2
+Added Pin To Net: NetName=NetR45_2 Pin=U1-V16
+Added Net: Name=NetR45_2
+Added Pin To Net: NetName=NetR46_2 Pin=R46-2
+Added Pin To Net: NetName=NetR46_2 Pin=U1-T1
+Added Net: Name=NetR46_2
+Added Member To Class: ClassName=MPU - PWR Member=Component C187 100nF
+Added Member To Class: ClassName=MPU - PWR Member=Component C188 100nF
+Added Member To Class: ClassName=MPU - DDR Member=Component C189 10pF
+Added Member To Class: ClassName=MPU - DDR Member=Component C190 10pF
+Added Member To Class: ClassName=MPU - IO Member=Component R44 200
+Added Member To Class: ClassName=MPU - IO Member=Component R45 200
+Added Member To Class: ClassName=MPU - DDR Member=Component R46 10k
+Added Member To Class: ClassName=MPU - DDR Member=Component R47 10k
+Added Member To Class: ClassName=MPU - DDR Member=Component R48 10k
+Added Member To Class: ClassName=MPU - DDR Member=Component R49 10k
+Added Member To Class: ClassName=MPU - DDR Member=Component Y2 ABM10W-24.0000MHZ-6-B1U-T3

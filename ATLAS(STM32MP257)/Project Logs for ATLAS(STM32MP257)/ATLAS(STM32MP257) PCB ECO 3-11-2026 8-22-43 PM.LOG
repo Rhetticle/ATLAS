@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=MPU_NRST Pin=R40-1
+Removed Pin From Net: NetName=1V8 Pin=R40-2
+Removed Member From Class: ClassName=MPU - DDR Member=R40
+Added Component: Designator=C191(CAP-0402)
+Added Component: Designator=R30(RES-0402)
+Added Pin To Net: NetName=GND Pin=C191-1
+Added Pin To Net: NetName=MPU_NRST Pin=C191-2
+Added Pin To Net: NetName=MPU_NRST Pin=R30-1
+Added Pin To Net: NetName=1V8 Pin=R30-2
+Added Member To Class: ClassName=MPU - DDR Member=Component C191 100nF
+Added Member To Class: ClassName=MPU - DDR Member=Component R30 10k

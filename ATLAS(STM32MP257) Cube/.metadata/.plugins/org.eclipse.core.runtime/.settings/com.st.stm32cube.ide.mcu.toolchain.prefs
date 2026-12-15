@@ -1,0 +1,5 @@
+eclipse.preferences.version=1
+local.format=1
+local/0/location=C\:\\ST\\STM32CubeIDE_1.19.0\\STM32CubeIDE\\toolchains\\arm-gnu-toolchain-14.3.rel1-mingw-w64-x86_64-aarch64-none-elf\\bin
+local/0/name=aarch64 14.3
+local/0/prefix=aarch64-none-elf-

@@ -1,0 +1,17 @@
+Removed Pin From Net: NetName=1V8 Pin=C122-2
+Removed Pin From Net: NetName=1V8 Pin=U1-F10
+Added Component: Designator=C186(CAP-0603)
+Added Pin To Net: NetName=ETH1V15 Pin=C34-2
+Added Pin To Net: NetName=ETH1V15 Pin=C35-2
+Added Pin To Net: NetName=ETH1V15 Pin=C36-2
+Added Pin To Net: NetName=ETH1V15 Pin=C37-2
+Added Pin To Net: NetName=VDDIO Pin=C122-2
+Added Pin To Net: NetName=GND Pin=C186-1
+Added Pin To Net: NetName=ETH1V15 Pin=L7-2
+Added Pin To Net: NetName=VDDIO Pin=U1-F10
+Added Pin To Net: NetName=ETH1V15 Pin=U2-53
+Added Pin To Net: NetName=ETH_CORE Pin=C186-2
+Added Pin To Net: NetName=ETH_CORE Pin=U2-16
+Added Net: Name=ETH_CORE
+Added Member To Class: ClassName=PMIC Buck Member=Component C186 10uF
+Added Rule: Name=Schematic Supply Nets_12

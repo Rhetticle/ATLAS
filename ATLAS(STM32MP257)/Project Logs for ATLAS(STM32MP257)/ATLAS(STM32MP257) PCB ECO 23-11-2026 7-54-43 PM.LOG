@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=VDD_SDCARD_IO Pin=C121-2
+Removed Pin From Net: NetName=VDD_SDCARD_IO Pin=U1-G10
+Added Pin To Net: NetName=1V8 Pin=C121-2
+Added Pin To Net: NetName=1V8 Pin=U1-G10

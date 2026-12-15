@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=GND Pin=U5-P1
+Change Component Footprint: Designator=C156 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Change Component Footprint: Designator=C157 Old Footprint=CAP-0603 New Footprint=CAP-0402
+Added Member To Class: ClassName=Ethernet Member=Component R20 10k
+Added Member To Class: ClassName=Ethernet Member=Component R21 10k
+Added Member To Class: ClassName=MPU - DDR Member=Component U1 STM32MP257FAI3
+Added Member To Class: ClassName=Ethernet Member=Component U4 KSZ9131RNX

@@ -1,0 +1,11 @@
+Change Component Designator: OldDesignator=R? NewDesignator=R24
+Change Component Designator: OldDesignator=R? NewDesignator=R25
+Change Component Designator: OldDesignator=R? NewDesignator=R26
+Change Component Designator: OldDesignator=R? NewDesignator=R27
+Change Component Designator: OldDesignator=R? NewDesignator=R28
+Change Component Designator: OldDesignator=R? NewDesignator=R29
+Added Member To Class: ClassName=EMMC Member=Component R24 4k7
+Added Member To Class: ClassName=EMMC Member=Component R25 4k7
+Added Member To Class: ClassName=EMMC Member=Component R26 4k7
+Added Member To Class: ClassName=EMMC Member=Component R28 4k7
+Added Member To Class: ClassName=EMMC Member=Component R29 4k7

@@ -1,0 +1,80 @@
+Added Component: Designator=C184(CAP-0201)
+Added Component: Designator=C185(CAP-0201)
+Added Component: Designator=R39(RES-0201)
+Added Component: Designator=U6(74LVCH2T45RA3-7)
+Added Pin To Net: NetName=GND Pin=C184-1
+Added Pin To Net: NetName=ETH1V8 Pin=C184-2
+Added Pin To Net: NetName=GND Pin=C185-1
+Added Pin To Net: NetName=3V3 Pin=C185-2
+Added Pin To Net: NetName=ETH_PHY_TXRX_D_N Pin=J1-P19
+Added Pin To Net: NetName=ETH_PHY_TXRX_D_P Pin=J1-P20
+Added Pin To Net: NetName=ETH_PHY_TXRX_C_N Pin=J1-P23
+Added Pin To Net: NetName=ETH_PHY_TXRX_C_P Pin=J1-P24
+Added Pin To Net: NetName=ETH_PHY_TXRX_B_N Pin=J1-P26
+Added Pin To Net: NetName=ETH_PHY_TXRX_B_P Pin=J1-P27
+Added Pin To Net: NetName=ETH_PHY_TXRX_A_N Pin=J1-P29
+Added Pin To Net: NetName=ETH_PHY_TXRX_A_P Pin=J1-P30
+Added Pin To Net: NetName=ETH1V8 Pin=R39-1
+Added Pin To Net: NetName=ETH1V8 Pin=U6-1
+Added Pin To Net: NetName=ETH_PHY_LED2# Pin=U6-2
+Added Pin To Net: NetName=ETH_PHY_LED1# Pin=U6-3
+Added Pin To Net: NetName=GND Pin=U6-4
+Added Pin To Net: NetName=3V3 Pin=U6-8
+Added Pin To Net: NetName=MPU_GPIO_PF12 Pin=J1-P117
+Added Pin To Net: NetName=MPU_GPIO_PF12 Pin=U1-K3
+Added Net: Name=MPU_GPIO_PF12
+Added Pin To Net: NetName=MPU_GPIO_PF14 Pin=J1-P112
+Added Pin To Net: NetName=MPU_GPIO_PF14 Pin=U1-H1
+Added Net: Name=MPU_GPIO_PF14
+Added Pin To Net: NetName=MPU_GPIO_PG5 Pin=J1-P118
+Added Pin To Net: NetName=MPU_GPIO_PG5 Pin=U1-L1
+Added Net: Name=MPU_GPIO_PG5
+Added Pin To Net: NetName=MPU_GPIO_PG6 Pin=J1-P113
+Added Pin To Net: NetName=MPU_GPIO_PG6 Pin=U1-H2
+Added Net: Name=MPU_GPIO_PG6
+Added Pin To Net: NetName=MPU_GPIO_PG9 Pin=J1-P109
+Added Pin To Net: NetName=MPU_GPIO_PG9 Pin=U1-G3
+Added Net: Name=MPU_GPIO_PG9
+Added Pin To Net: NetName=MPU_GPIO_PG10 Pin=J1-P114
+Added Pin To Net: NetName=MPU_GPIO_PG10 Pin=U1-H3
+Added Net: Name=MPU_GPIO_PG10
+Added Pin To Net: NetName=MPU_GPIO_PG12 Pin=J1-P115
+Added Pin To Net: NetName=MPU_GPIO_PG12 Pin=U1-J3
+Added Net: Name=MPU_GPIO_PG12
+Added Pin To Net: NetName=MPU_GPIO_PG14 Pin=J1-P108
+Added Pin To Net: NetName=MPU_GPIO_PG14 Pin=J1-P119
+Added Pin To Net: NetName=MPU_GPIO_PG14 Pin=U1-G4
+Added Net: Name=MPU_GPIO_PG14
+Added Pin To Net: NetName=MPU_GPIO_PI12 Pin=J1-P111
+Added Pin To Net: NetName=MPU_GPIO_PI12 Pin=U1-G1
+Added Net: Name=MPU_GPIO_PI12
+Added Pin To Net: NetName=MPU_GPIO_PI13 Pin=J1-P110
+Added Pin To Net: NetName=MPU_GPIO_PI13 Pin=U1-G2
+Added Net: Name=MPU_GPIO_PI13
+Added Pin To Net: NetName=MPU_GPIO_PJ8 Pin=U1-M2
+Added Net: Name=MPU_GPIO_PJ8
+Added Pin To Net: NetName=MPU_GPIO_PJ9 Pin=J1-S123
+Added Pin To Net: NetName=MPU_GPIO_PJ9 Pin=U1-M1
+Added Net: Name=MPU_GPIO_PJ9
+Added Pin To Net: NetName=MPU_GPIO_PJ12 Pin=J1-S142
+Added Pin To Net: NetName=MPU_GPIO_PJ12 Pin=U1-L2
+Added Net: Name=MPU_GPIO_PJ12
+Added Pin To Net: NetName=MPU_GPIO_PJ15 Pin=J1-P116
+Added Pin To Net: NetName=MPU_GPIO_PJ15 Pin=U1-K2
+Added Net: Name=MPU_GPIO_PJ15
+Added Pin To Net: NetName=MPU_I2C4_SCL Pin=J1-S48
+Added Pin To Net: NetName=MPU_I2C4_SCL Pin=U1-E13
+Added Net: Name=MPU_I2C4_SCL
+Added Pin To Net: NetName=MPU_I2C4_SDA Pin=J1-S49
+Added Pin To Net: NetName=MPU_I2C4_SDA Pin=U1-D13
+Added Net: Name=MPU_I2C4_SDA
+Added Pin To Net: NetName=NetR39_2 Pin=R39-2
+Added Pin To Net: NetName=NetR39_2 Pin=U6-5
+Added Net: Name=NetR39_2
+Added Pin To Net: NetName=SMARC_GBE0_LINK1000# Pin=J1-P22
+Added Pin To Net: NetName=SMARC_GBE0_LINK1000# Pin=U6-7
+Added Net: Name=SMARC_GBE0_LINK1000#
+Added Pin To Net: NetName=SMARC_GBE0_LINK_ACT# Pin=J1-P25
+Added Pin To Net: NetName=SMARC_GBE0_LINK_ACT# Pin=U6-6
+Added Net: Name=SMARC_GBE0_LINK_ACT#
+Added Class: Name=Level Shifting

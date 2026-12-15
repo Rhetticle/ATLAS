@@ -1,0 +1,4 @@
+Added Component: Designator=SW1(PTS636SL50SMTR LFS)
+Added Pin To Net: NetName=GND Pin=SW1-1
+Added Pin To Net: NetName=SMARC_NRST Pin=SW1-2
+Added Member To Class: ClassName=Boot Selector Member=Component SW1 PTS636SM43SMTR LFS

@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=MPU_DSI_TE Pin=U1-B20
+Added Pin To Net: NetName=MPU_DSI_TE Pin=U1-K7

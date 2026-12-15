@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=DDR_DQ4 Pin=U1-T21
+Removed Pin From Net: NetName=DDR_DQ6 Pin=U1-U21
+Added Pin To Net: NetName=DDR_DQ0 Pin=U1-T21
+Added Pin To Net: NetName=DDR_DQ4 Pin=U1-U21
+Added Member To Class: ClassName=DDR - IO Member=Component U3 K4A8G165WB-BIRC

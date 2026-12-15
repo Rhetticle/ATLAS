@@ -1,0 +1,6 @@
+Added Pin To Net: NetName=MPU_FDCAN1_RX Pin=J1-P144
+Added Pin To Net: NetName=MPU_FDCAN1_RX Pin=U1-M4
+Added Net: Name=MPU_FDCAN1_RX
+Added Pin To Net: NetName=MPU_FDCAN1_TX Pin=J1-P143
+Added Pin To Net: NetName=MPU_FDCAN1_TX Pin=U1-J4
+Added Net: Name=MPU_FDCAN1_TX

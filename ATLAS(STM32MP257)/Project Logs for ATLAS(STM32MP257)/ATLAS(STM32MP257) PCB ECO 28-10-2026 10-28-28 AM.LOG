@@ -1,0 +1,25 @@
+Added Pin To Net: NetName=MPU_DSI_CK_N Pin=U1-B8
+Added Net: Name=MPU_DSI_CK_N
+Added Pin To Net: NetName=MPU_DSI_CK_P Pin=U1-A8
+Added Net: Name=MPU_DSI_CK_P
+Added Pin To Net: NetName=MPU_DSI_D0_N Pin=U1-B9
+Added Net: Name=MPU_DSI_D0_N
+Added Pin To Net: NetName=MPU_DSI_D0_P Pin=U1-C9
+Added Net: Name=MPU_DSI_D0_P
+Added Pin To Net: NetName=MPU_DSI_D1_N Pin=U1-E9
+Added Net: Name=MPU_DSI_D1_N
+Added Pin To Net: NetName=MPU_DSI_D1_P Pin=U1-D9
+Added Net: Name=MPU_DSI_D1_P
+Added Pin To Net: NetName=MPU_DSI_D2_N Pin=U1-D8
+Added Net: Name=MPU_DSI_D2_N
+Added Pin To Net: NetName=MPU_DSI_D2_P Pin=U1-C8
+Added Net: Name=MPU_DSI_D2_P
+Added Pin To Net: NetName=MPU_DSI_D3_N Pin=U1-B7
+Added Net: Name=MPU_DSI_D3_N
+Added Pin To Net: NetName=MPU_DSI_D3_P Pin=U1-A7
+Added Net: Name=MPU_DSI_D3_P
+Added Differential Pair: Name=MPU_DSI_CK
+Added Differential Pair: Name=MPU_DSI_D0
+Added Differential Pair: Name=MPU_DSI_D1
+Added Differential Pair: Name=MPU_DSI_D2
+Added Differential Pair: Name=MPU_DSI_D3

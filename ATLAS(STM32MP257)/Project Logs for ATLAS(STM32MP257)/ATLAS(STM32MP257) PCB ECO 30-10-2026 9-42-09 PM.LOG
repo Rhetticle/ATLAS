@@ -1,0 +1,59 @@
+Added Component: Designator=C173(CAP-0603)
+Added Component: Designator=C174(CAP-0201)
+Added Component: Designator=C175(CAP-0201)
+Added Component: Designator=C176(CAP-0201)
+Added Component: Designator=C177(CAP-0201)
+Added Component: Designator=C178(CAP-0201)
+Added Component: Designator=C179(CAP-0603)
+Added Component: Designator=C180(CAP-0201)
+Added Component: Designator=C181(CAP-0201)
+Added Component: Designator=C182(CAP-0201)
+Added Component: Designator=C183(CAP-0201)
+Added Component: Designator=U5(SAMS-FBGA-153)
+Add component (AddParameter): Name = "Datasheet URL"; Value = "https://datasheet.ciiva.com/26785/klm4g1fe3b-b001-26785566.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Version"; Value = "Rev. 1.0, 10/2011"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Samsung Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer URL"; Value = "http://www.samsung.com/semiconductor/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package Description"; Value = "153-Pin Fine Pitch Ball Grid Array, Body 13 x 11.5 mm, Pitch 0.5 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package Reference"; Value = "FBGA-153"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C173-1
+Added Pin To Net: NetName=1V8 Pin=C173-2
+Added Pin To Net: NetName=GND Pin=C174-1
+Added Pin To Net: NetName=1V8 Pin=C174-2
+Added Pin To Net: NetName=GND Pin=C175-1
+Added Pin To Net: NetName=1V8 Pin=C175-2
+Added Pin To Net: NetName=GND Pin=C176-1
+Added Pin To Net: NetName=1V8 Pin=C176-2
+Added Pin To Net: NetName=GND Pin=C177-1
+Added Pin To Net: NetName=1V8 Pin=C177-2
+Added Pin To Net: NetName=GND Pin=C178-1
+Added Pin To Net: NetName=1V8 Pin=C178-2
+Added Pin To Net: NetName=GND Pin=C179-1
+Added Pin To Net: NetName=3V3 Pin=C179-2
+Added Pin To Net: NetName=GND Pin=C180-1
+Added Pin To Net: NetName=3V3 Pin=C180-2
+Added Pin To Net: NetName=GND Pin=C181-1
+Added Pin To Net: NetName=3V3 Pin=C181-2
+Added Pin To Net: NetName=GND Pin=C182-1
+Added Pin To Net: NetName=3V3 Pin=C182-2
+Added Pin To Net: NetName=GND Pin=C183-1
+Added Pin To Net: NetName=3V3 Pin=C183-2
+Added Pin To Net: NetName=GND Pin=U5-C4
+Added Pin To Net: NetName=1V8 Pin=U5-C6
+Added Pin To Net: NetName=3V3 Pin=U5-E6
+Added Pin To Net: NetName=GND Pin=U5-E7
+Added Pin To Net: NetName=3V3 Pin=U5-F5
+Added Pin To Net: NetName=GND Pin=U5-G5
+Added Pin To Net: NetName=GND Pin=U5-H10
+Added Pin To Net: NetName=3V3 Pin=U5-J10
+Added Pin To Net: NetName=GND Pin=U5-K8
+Added Pin To Net: NetName=3V3 Pin=U5-K9
+Added Pin To Net: NetName=1V8 Pin=U5-M4
+Added Pin To Net: NetName=GND Pin=U5-N2
+Added Pin To Net: NetName=1V8 Pin=U5-N4
+Added Pin To Net: NetName=GND Pin=U5-N5
+Added Pin To Net: NetName=1V8 Pin=U5-P3
+Added Pin To Net: NetName=GND Pin=U5-P4
+Added Pin To Net: NetName=1V8 Pin=U5-P5
+Added Pin To Net: NetName=GND Pin=U5-P6
+Added Class: Name=EMMC

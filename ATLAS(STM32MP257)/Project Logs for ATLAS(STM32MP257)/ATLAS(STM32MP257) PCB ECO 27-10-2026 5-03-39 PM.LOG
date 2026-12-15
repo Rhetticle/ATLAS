@@ -1,0 +1,4 @@
+Removed Member From Class: ClassName=DDR_ADDR_CMD Member=DDR_ALERTN
+Removed Member From Class: ClassName=DDR_DQ Member=DDR_ALERTN
+Removed Member From Class: ClassName=DDR_DQ Member=DDR_LDMN
+Removed Member From Class: ClassName=DDR_DQ Member=DDR_UDMN

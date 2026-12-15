@@ -1,0 +1,149 @@
+Change Component Footprint: Designator=U3 Old Footprint=MT40A1G4RH-083E:B New Footprint=K4A8G165WB-BIRC
+Change Component Comment : Designator=C40 Old Comment=10uF New Comment=4u7F
+Change Component Comment : Designator=C41 Old Comment=10uF New Comment=4u7F
+Change Component Comment : Designator=C42 Old Comment=10uF New Comment=4u7F
+Change Component Comment : Designator=C43 Old Comment=10uF New Comment=4u7F
+Change Component Comment : Designator=C44 Old Comment=10uF New Comment=4u7F
+Change Component Comment : Designator=C45 Old Comment=10uF New Comment=4u7F
+Change Component Comment : Designator=C46 Old Comment=10uF New Comment=4u7F
+Change Component Comment : Designator=C47 Old Comment=10uF New Comment=4u7F
+Change Component Comment : Designator=U3 Old Comment=MT40A1G4RH-083E:B New Comment=K4A8G165WB-BIRC
+Change component parameters: Designator = "U3" ("U3"); Footprint = "MT40A1G4RH-083E:B"; UniqueID = "\GSKONNYN" ("\GSKONNYN")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/AS4C512M16D4A-62BCN/Alliance+Hose/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Alliance Memory, Inc."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "AS4C512M16D4A-62BCN"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/AS4C512M16D4A-62BCN/Alliance+Hose/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C128(CAP-0603)
+Added Component: Designator=C129(CAP-0603)
+Added Component: Designator=C130(CAP-0603)
+Added Component: Designator=C131(CAP-0201)
+Added Component: Designator=C132(CAP-0201)
+Added Component: Designator=C133(CAP-0201)
+Added Component: Designator=C134(CAP-0201)
+Added Component: Designator=C135(CAP-0201)
+Added Component: Designator=C136(CAP-0201)
+Added Component: Designator=C137(CAP-0201)
+Added Component: Designator=C138(CAP-0201)
+Added Component: Designator=C139(CAP-0201)
+Added Component: Designator=C140(CAP-0201)
+Added Component: Designator=C141(CAP-0603)
+Added Component: Designator=C142(CAP-0603)
+Added Component: Designator=C143(CAP-0201)
+Added Component: Designator=C144(CAP-0201)
+Added Component: Designator=C145(CAP-0201)
+Added Component: Designator=C146(CAP-0201)
+Added Component: Designator=C147(CAP-0201)
+Added Component: Designator=C148(CAP-0201)
+Added Component: Designator=C149(CAP-0201)
+Added Component: Designator=C150(CAP-0201)
+Added Component: Designator=C151(CAP-0201)
+Added Component: Designator=C152(CAP-0603)
+Added Component: Designator=C153(CAP-0201)
+Added Component: Designator=C154(CAP-0201)
+Added Component: Designator=C155(CAP-0201)
+Added Pin To Net: NetName=GND Pin=C128-2
+Added Pin To Net: NetName=GND Pin=C129-1
+Added Pin To Net: NetName=VDD_DDR Pin=C129-2
+Added Pin To Net: NetName=GND Pin=C130-1
+Added Pin To Net: NetName=VDD_DDR Pin=C130-2
+Added Pin To Net: NetName=GND Pin=C131-1
+Added Pin To Net: NetName=VDD_DDR Pin=C131-2
+Added Pin To Net: NetName=GND Pin=C132-1
+Added Pin To Net: NetName=VDD_DDR Pin=C132-2
+Added Pin To Net: NetName=GND Pin=C133-1
+Added Pin To Net: NetName=VDD_DDR Pin=C133-2
+Added Pin To Net: NetName=GND Pin=C134-1
+Added Pin To Net: NetName=VDD_DDR Pin=C134-2
+Added Pin To Net: NetName=GND Pin=C135-1
+Added Pin To Net: NetName=VDD_DDR Pin=C135-2
+Added Pin To Net: NetName=GND Pin=C136-1
+Added Pin To Net: NetName=VDD_DDR Pin=C136-2
+Added Pin To Net: NetName=GND Pin=C137-1
+Added Pin To Net: NetName=VDD_DDR Pin=C137-2
+Added Pin To Net: NetName=GND Pin=C138-1
+Added Pin To Net: NetName=VDD_DDR Pin=C138-2
+Added Pin To Net: NetName=GND Pin=C139-1
+Added Pin To Net: NetName=VDD_DDR Pin=C139-2
+Added Pin To Net: NetName=GND Pin=C140-1
+Added Pin To Net: NetName=VDD_DDR Pin=C140-2
+Added Pin To Net: NetName=GND Pin=C141-1
+Added Pin To Net: NetName=VDD_DDR Pin=C141-2
+Added Pin To Net: NetName=GND Pin=C142-1
+Added Pin To Net: NetName=VDD_DDR Pin=C142-2
+Added Pin To Net: NetName=GND Pin=C143-1
+Added Pin To Net: NetName=VDD_DDR Pin=C143-2
+Added Pin To Net: NetName=GND Pin=C144-1
+Added Pin To Net: NetName=VDD_DDR Pin=C144-2
+Added Pin To Net: NetName=GND Pin=C145-1
+Added Pin To Net: NetName=VDD_DDR Pin=C145-2
+Added Pin To Net: NetName=GND Pin=C146-1
+Added Pin To Net: NetName=VDD_DDR Pin=C146-2
+Added Pin To Net: NetName=GND Pin=C147-1
+Added Pin To Net: NetName=VDD_DDR Pin=C147-2
+Added Pin To Net: NetName=GND Pin=C148-1
+Added Pin To Net: NetName=VDD_DDR Pin=C148-2
+Added Pin To Net: NetName=GND Pin=C149-1
+Added Pin To Net: NetName=VDD_DDR Pin=C149-2
+Added Pin To Net: NetName=GND Pin=C150-1
+Added Pin To Net: NetName=VDD_DDR Pin=C150-2
+Added Pin To Net: NetName=GND Pin=C151-1
+Added Pin To Net: NetName=VDD_DDR Pin=C151-2
+Added Pin To Net: NetName=GND Pin=C152-1
+Added Pin To Net: NetName=GND Pin=C153-1
+Added Pin To Net: NetName=GND Pin=C154-1
+Added Pin To Net: NetName=GND Pin=C155-1
+Added Pin To Net: NetName=VDD_DDR Pin=U3-A1
+Added Pin To Net: NetName=GND Pin=U3-A2
+Added Pin To Net: NetName=GND Pin=U3-A8
+Added Pin To Net: NetName=VDD_DDR Pin=U3-A9
+Added Pin To Net: NetName=GND Pin=U3-B2
+Added Pin To Net: NetName=VDD_DDR Pin=U3-B3
+Added Pin To Net: NetName=VDD_DDR Pin=U3-B9
+Added Pin To Net: NetName=VDD_DDR Pin=U3-C1
+Added Pin To Net: NetName=GND Pin=U3-C9
+Added Pin To Net: NetName=VDD_DDR Pin=U3-D1
+Added Pin To Net: NetName=GND Pin=U3-D2
+Added Pin To Net: NetName=GND Pin=U3-D8
+Added Pin To Net: NetName=VDD_DDR Pin=U3-D9
+Added Pin To Net: NetName=GND Pin=U3-E1
+Added Pin To Net: NetName=GND Pin=U3-E3
+Added Pin To Net: NetName=GND Pin=U3-E8
+Added Pin To Net: NetName=GND Pin=U3-E9
+Added Pin To Net: NetName=GND Pin=U3-F1
+Added Pin To Net: NetName=VDD_DDR Pin=U3-F2
+Added Pin To Net: NetName=VDD_DDR Pin=U3-F8
+Added Pin To Net: NetName=VDD_DDR Pin=U3-G1
+Added Pin To Net: NetName=VDD_DDR Pin=U3-G7
+Added Pin To Net: NetName=GND Pin=U3-G8
+Added Pin To Net: NetName=VDD_DDR Pin=U3-G9
+Added Pin To Net: NetName=GND Pin=U3-H1
+Added Pin To Net: NetName=GND Pin=U3-H9
+Added Pin To Net: NetName=VDD_DDR Pin=U3-J1
+Added Pin To Net: NetName=GND Pin=U3-J2
+Added Pin To Net: NetName=VDD_DDR Pin=U3-J8
+Added Pin To Net: NetName=VDD_DDR Pin=U3-J9
+Added Pin To Net: NetName=GND Pin=U3-K1
+Added Pin To Net: NetName=GND Pin=U3-K9
+Added Pin To Net: NetName=VDD_DDR Pin=U3-L1
+Added Pin To Net: NetName=VDD_DDR Pin=U3-L9
+Added Pin To Net: NetName=GND Pin=U3-M9
+Added Pin To Net: NetName=GND Pin=U3-N1
+Added Pin To Net: NetName=VDD_DDR Pin=U3-R1
+Added Pin To Net: NetName=GND Pin=U3-T1
+Added Pin To Net: NetName=VDD_DDR Pin=U3-T9
+Added Pin To Net: NetName=VPP_DDR Pin=C128-1
+Added Pin To Net: NetName=VPP_DDR Pin=C152-2
+Added Pin To Net: NetName=VPP_DDR Pin=C153-2
+Added Pin To Net: NetName=VPP_DDR Pin=C154-2
+Added Pin To Net: NetName=VPP_DDR Pin=C155-2
+Added Pin To Net: NetName=VPP_DDR Pin=U2-7
+Added Pin To Net: NetName=VPP_DDR Pin=U3-B1
+Added Pin To Net: NetName=VPP_DDR Pin=U3-M1
+Added Pin To Net: NetName=VPP_DDR Pin=U3-R9
+Added Net: Name=VPP_DDR
+Change Class Name : Old Net Name=DDR New Net Name=DDR - IO
+Added Class: Name=DDR - PWR
+Added Member To Class: ClassName=PMIC LDO+CTRL Member=Component C128 4u7F
+Added Rule: Name=Schematic Supply Nets_4

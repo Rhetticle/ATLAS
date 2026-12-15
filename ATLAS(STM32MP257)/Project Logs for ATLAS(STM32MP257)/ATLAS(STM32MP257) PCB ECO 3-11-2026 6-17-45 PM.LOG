@@ -1,0 +1,2 @@
+Added Pin To Net: NetName=MPU_PWR_ON Pin=U1-T5
+Added Pin To Net: NetName=MPU_PWR_CPU_ON Pin=U1-T6

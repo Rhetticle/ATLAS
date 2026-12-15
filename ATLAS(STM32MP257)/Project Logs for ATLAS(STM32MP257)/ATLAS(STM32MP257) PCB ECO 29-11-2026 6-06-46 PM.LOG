@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=VPP_DDR Pin=C155-2
+Removed Pin From Net: NetName=VPP_DDR Pin=U3-M1
+Added Pin To Net: NetName=DDR_VREF Pin=C155-2
+Added Pin To Net: NetName=DDR_VREF Pin=U3-M1

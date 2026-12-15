@@ -1,0 +1,14 @@
+Added Pin To Net: NetName=MPU_USB3_D_N Pin=J1-P61
+Added Pin To Net: NetName=MPU_USB3_D_N Pin=U1-Y17
+Added Net: Name=MPU_USB3_D_N
+Added Pin To Net: NetName=MPU_USB3_D_P Pin=J1-P60
+Added Pin To Net: NetName=MPU_USB3_D_P Pin=U1-W17
+Added Net: Name=MPU_USB3_D_P
+Added Pin To Net: NetName=MPU_USBHS_D_N Pin=J1-P66
+Added Pin To Net: NetName=MPU_USBHS_D_N Pin=U1-AB16
+Added Net: Name=MPU_USBHS_D_N
+Added Pin To Net: NetName=MPU_USBHS_D_P Pin=J1-P65
+Added Pin To Net: NetName=MPU_USBHS_D_P Pin=U1-AA16
+Added Net: Name=MPU_USBHS_D_P
+Added Differential Pair: Name=MPU_USB3_D
+Added Differential Pair: Name=MPU_USBHS_D

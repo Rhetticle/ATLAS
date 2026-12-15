@@ -1,0 +1,6 @@
+Added Pin To Net: NetName=MPU_UART6_RX Pin=U1-AB4
+Added Pin To Net: NetName=MPU_UART6_TX Pin=U1-Y2
+Added Pin To Net: NetName=MPU_UART5_RX Pin=J1-P137
+Added Net: Name=MPU_UART5_RX
+Added Pin To Net: NetName=MPU_UART5_TX Pin=J1-P136
+Added Net: Name=MPU_UART5_TX

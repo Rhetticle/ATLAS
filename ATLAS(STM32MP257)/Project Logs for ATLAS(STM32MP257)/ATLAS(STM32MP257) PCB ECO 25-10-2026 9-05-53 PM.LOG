@@ -1,0 +1,174 @@
+Added Component: Designator=R3(RES-0201)
+Added Component: Designator=R4(RES-0201)
+Added Component: Designator=R5(RES-0201)
+Added Component: Designator=R6(RES-0201)
+Added Pin To Net: NetName=GND Pin=R3-2
+Added Pin To Net: NetName=GND Pin=R4-2
+Added Pin To Net: NetName=GND Pin=R5-1
+Added Pin To Net: NetName=GND Pin=R6-1
+Added Pin To Net: NetName=GND Pin=U3-N9
+Added Pin To Net: NetName=GND Pin=U3-T3
+Added Pin To Net: NetName=DDR_A0 Pin=U1-M18
+Added Pin To Net: NetName=DDR_A0 Pin=U3-P3
+Added Net: Name=DDR_A0
+Added Pin To Net: NetName=DDR_A1 Pin=U1-H17
+Added Pin To Net: NetName=DDR_A1 Pin=U3-P7
+Added Net: Name=DDR_A1
+Added Pin To Net: NetName=DDR_A2 Pin=U1-J19
+Added Pin To Net: NetName=DDR_A2 Pin=U3-R3
+Added Net: Name=DDR_A2
+Added Pin To Net: NetName=DDR_A3 Pin=U1-G18
+Added Pin To Net: NetName=DDR_A3 Pin=U3-N7
+Added Net: Name=DDR_A3
+Added Pin To Net: NetName=DDR_A4 Pin=U1-L17
+Added Pin To Net: NetName=DDR_A4 Pin=U3-N3
+Added Net: Name=DDR_A4
+Added Pin To Net: NetName=DDR_A5 Pin=U1-L18
+Added Pin To Net: NetName=DDR_A5 Pin=U3-P8
+Added Net: Name=DDR_A5
+Added Pin To Net: NetName=DDR_A6 Pin=U1-K18
+Added Pin To Net: NetName=DDR_A6 Pin=U3-P2
+Added Net: Name=DDR_A6
+Added Pin To Net: NetName=DDR_A7 Pin=U1-N17
+Added Pin To Net: NetName=DDR_A7 Pin=U3-R8
+Added Net: Name=DDR_A7
+Added Pin To Net: NetName=DDR_A8 Pin=U1-K19
+Added Pin To Net: NetName=DDR_A8 Pin=U3-R2
+Added Net: Name=DDR_A8
+Added Pin To Net: NetName=DDR_A9 Pin=U1-P19
+Added Pin To Net: NetName=DDR_A9 Pin=U3-R7
+Added Net: Name=DDR_A9
+Added Pin To Net: NetName=DDR_A10 Pin=U1-R18
+Added Pin To Net: NetName=DDR_A10 Pin=U3-M3
+Added Net: Name=DDR_A10
+Added Pin To Net: NetName=DDR_A11 Pin=U1-N18
+Added Pin To Net: NetName=DDR_A11 Pin=U3-T2
+Added Net: Name=DDR_A11
+Added Pin To Net: NetName=DDR_A12 Pin=U1-P18
+Added Pin To Net: NetName=DDR_A12 Pin=U3-M7
+Added Net: Name=DDR_A12
+Added Pin To Net: NetName=DDR_A13 Pin=U1-R17
+Added Pin To Net: NetName=DDR_A13 Pin=U3-T8
+Added Net: Name=DDR_A13
+Added Pin To Net: NetName=DDR_ACTN Pin=U1-H18
+Added Pin To Net: NetName=DDR_ACTN Pin=U3-L3
+Added Net: Name=DDR_ACTN
+Added Pin To Net: NetName=DDR_ALERTN Pin=U3-P9
+Added Net: Name=DDR_ALERTN
+Added Pin To Net: NetName=DDR_BA0 Pin=U1-R19
+Added Pin To Net: NetName=DDR_BA0 Pin=U3-N2
+Added Net: Name=DDR_BA0
+Added Pin To Net: NetName=DDR_BA1 Pin=U1-J17
+Added Pin To Net: NetName=DDR_BA1 Pin=U3-N8
+Added Net: Name=DDR_BA1
+Added Pin To Net: NetName=DDR_BG0 Pin=U1-H19
+Added Pin To Net: NetName=DDR_BG0 Pin=U3-M2
+Added Net: Name=DDR_BG0
+Added Pin To Net: NetName=DDR_CASN Pin=U1-T19
+Added Pin To Net: NetName=DDR_CASN Pin=U3-M8
+Added Net: Name=DDR_CASN
+Added Pin To Net: NetName=DDR_CK_N Pin=U1-M19
+Added Pin To Net: NetName=DDR_CK_N Pin=U3-K8
+Added Net: Name=DDR_CK_N
+Added Pin To Net: NetName=DDR_CK_P Pin=U1-N19
+Added Pin To Net: NetName=DDR_CK_P Pin=U3-K7
+Added Net: Name=DDR_CK_P
+Added Pin To Net: NetName=DDR_CKE Pin=U1-M16
+Added Pin To Net: NetName=DDR_CKE Pin=U3-K2
+Added Net: Name=DDR_CKE
+Added Pin To Net: NetName=DDR_CSN Pin=U1-N16
+Added Pin To Net: NetName=DDR_CSN Pin=U3-L7
+Added Net: Name=DDR_CSN
+Added Pin To Net: NetName=DDR_DQ0 Pin=U1-W22
+Added Pin To Net: NetName=DDR_DQ0 Pin=U3-G2
+Added Net: Name=DDR_DQ0
+Added Pin To Net: NetName=DDR_DQ1 Pin=U1-Y21
+Added Pin To Net: NetName=DDR_DQ1 Pin=U3-F7
+Added Net: Name=DDR_DQ1
+Added Pin To Net: NetName=DDR_DQ2 Pin=U1-Y22
+Added Pin To Net: NetName=DDR_DQ2 Pin=U3-H3
+Added Net: Name=DDR_DQ2
+Added Pin To Net: NetName=DDR_DQ3 Pin=U1-AA22
+Added Pin To Net: NetName=DDR_DQ3 Pin=U3-H7
+Added Net: Name=DDR_DQ3
+Added Pin To Net: NetName=DDR_DQ4 Pin=U1-T21
+Added Pin To Net: NetName=DDR_DQ4 Pin=U3-H2
+Added Net: Name=DDR_DQ4
+Added Pin To Net: NetName=DDR_DQ5 Pin=U1-T20
+Added Pin To Net: NetName=DDR_DQ5 Pin=U3-H8
+Added Net: Name=DDR_DQ5
+Added Pin To Net: NetName=DDR_DQ6 Pin=U1-U21
+Added Pin To Net: NetName=DDR_DQ6 Pin=U3-J3
+Added Net: Name=DDR_DQ6
+Added Pin To Net: NetName=DDR_DQ7 Pin=U1-U20
+Added Pin To Net: NetName=DDR_DQ7 Pin=U3-J7
+Added Net: Name=DDR_DQ7
+Added Pin To Net: NetName=DDR_DQ8 Pin=U1-M21
+Added Pin To Net: NetName=DDR_DQ8 Pin=U3-A3
+Added Net: Name=DDR_DQ8
+Added Pin To Net: NetName=DDR_DQ9 Pin=U1-M22
+Added Pin To Net: NetName=DDR_DQ9 Pin=U3-B8
+Added Net: Name=DDR_DQ9
+Added Pin To Net: NetName=DDR_DQ10 Pin=U1-L21
+Added Pin To Net: NetName=DDR_DQ10 Pin=U3-C3
+Added Net: Name=DDR_DQ10
+Added Pin To Net: NetName=DDR_DQ11 Pin=U1-L22
+Added Pin To Net: NetName=DDR_DQ11 Pin=U3-C7
+Added Net: Name=DDR_DQ11
+Added Pin To Net: NetName=DDR_DQ12 Pin=U1-T22
+Added Pin To Net: NetName=DDR_DQ12 Pin=U3-C2
+Added Net: Name=DDR_DQ12
+Added Pin To Net: NetName=DDR_DQ13 Pin=U1-R20
+Added Pin To Net: NetName=DDR_DQ13 Pin=U3-C8
+Added Net: Name=DDR_DQ13
+Added Pin To Net: NetName=DDR_DQ14 Pin=U1-R21
+Added Pin To Net: NetName=DDR_DQ14 Pin=U3-D3
+Added Net: Name=DDR_DQ14
+Added Pin To Net: NetName=DDR_DQ15 Pin=U1-R22
+Added Pin To Net: NetName=DDR_DQ15 Pin=U3-D7
+Added Net: Name=DDR_DQ15
+Added Pin To Net: NetName=DDR_LDMN Pin=U1-W21
+Added Pin To Net: NetName=DDR_LDMN Pin=U3-E7
+Added Net: Name=DDR_LDMN
+Added Pin To Net: NetName=DDR_LDQS_N Pin=U1-W20
+Added Pin To Net: NetName=DDR_LDQS_N Pin=U3-F3
+Added Net: Name=DDR_LDQS_N
+Added Pin To Net: NetName=DDR_LDQS_P Pin=U1-V20
+Added Pin To Net: NetName=DDR_LDQS_P Pin=U3-G3
+Added Net: Name=DDR_LDQS_P
+Added Pin To Net: NetName=DDR_ODT Pin=R4-1
+Added Pin To Net: NetName=DDR_ODT Pin=U1-M17
+Added Pin To Net: NetName=DDR_ODT Pin=U3-K3
+Added Net: Name=DDR_ODT
+Added Pin To Net: NetName=DDR_RASN Pin=U1-P16
+Added Pin To Net: NetName=DDR_RASN Pin=U3-L8
+Added Net: Name=DDR_RASN
+Added Pin To Net: NetName=DDR_RESETN Pin=R3-1
+Added Pin To Net: NetName=DDR_RESETN Pin=U1-F18
+Added Pin To Net: NetName=DDR_RESETN Pin=U3-P1
+Added Net: Name=DDR_RESETN
+Added Pin To Net: NetName=DDR_UDMN Pin=U1-P20
+Added Pin To Net: NetName=DDR_UDMN Pin=U3-E2
+Added Net: Name=DDR_UDMN
+Added Pin To Net: NetName=DDR_UDQS_N Pin=U1-N21
+Added Pin To Net: NetName=DDR_UDQS_N Pin=U3-A7
+Added Net: Name=DDR_UDQS_N
+Added Pin To Net: NetName=DDR_UDQS_P Pin=U1-N20
+Added Pin To Net: NetName=DDR_UDQS_P Pin=U3-B7
+Added Net: Name=DDR_UDQS_P
+Added Pin To Net: NetName=DDR_WEN Pin=U1-P17
+Added Pin To Net: NetName=DDR_WEN Pin=U3-L2
+Added Net: Name=DDR_WEN
+Added Pin To Net: NetName=NetR5_2 Pin=R5-2
+Added Pin To Net: NetName=NetR5_2 Pin=U3-F9
+Added Net: Name=NetR5_2
+Added Pin To Net: NetName=NetR6_2 Pin=R6-2
+Added Pin To Net: NetName=NetR6_2 Pin=U1-K16
+Added Net: Name=NetR6_2
+Added Differential Pair: Name=DDR_CK
+Added Differential Pair: Name=DDR_LDQS
+Added Differential Pair: Name=DDR_UDQS
+Added Member To Class: ClassName=DDR - IO Member=Component R3 10k
+Added Member To Class: ClassName=DDR - IO Member=Component R4 56R
+Added Member To Class: ClassName=DDR - IO Member=Component R5 240R
+Added Member To Class: ClassName=MPU - DDR Member=Component R6 240R

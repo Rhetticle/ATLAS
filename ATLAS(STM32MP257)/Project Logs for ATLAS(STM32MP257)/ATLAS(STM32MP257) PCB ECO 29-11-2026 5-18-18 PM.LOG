@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=MPU_SDMMC1_D3 Pin=U5-A2
+Removed Pin From Net: NetName=GND Pin=U5-P1
+Added Pin To Net: NetName=GND Pin=U5-A6
+Added Pin To Net: NetName=GND Pin=U5-J5

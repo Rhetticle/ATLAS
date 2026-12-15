@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=MPU_BOOT1 Pin=R47-1
+Removed Pin From Net: NetName=1V8 Pin=R47-2
+Removed Pin From Net: NetName=MPU_BOOT0 Pin=R48-2
+Removed Pin From Net: NetName=GND Pin=R49-1
+Removed Pin From Net: NetName=MPU_BOOT2 Pin=R49-2
+Removed Member From Class: ClassName=MPU - DDR Member=R49
+Change Component Footprint: Designator=R47 Old Footprint=RES-0201 New Footprint=RES-0402
+Change Component Footprint: Designator=R48 Old Footprint=RES-0201 New Footprint=RES-0402
+Added Component: Designator=R40(RES-0402)
+Added Pin To Net: NetName=MPU_BOOT1 Pin=R40-1
+Added Pin To Net: NetName=1V8 Pin=R40-2
+Added Pin To Net: NetName=GND Pin=R47-1
+Added Pin To Net: NetName=MPU_BOOT0 Pin=R47-2
+Added Pin To Net: NetName=MPU_BOOT2 Pin=R48-2
+Added Member To Class: ClassName=MPU - DDR Member=Component R40 10k
