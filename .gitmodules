@@ -1,0 +1,3 @@
+[submodule "firmware/STM32MP257/buildroot"]
+	path = firmware/STM32MP257/buildroot
+	url = https://github.com/buildroot/buildroot.git
