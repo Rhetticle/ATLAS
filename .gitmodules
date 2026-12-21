@@ -1,3 +1,6 @@
 [submodule "Firmware/STM32MP257/buildroot"]
 	path = Firmware/STM32MP257/buildroot
 	url = https://github.com/bootlin/buildroot.git
+[submodule "Firmware/STM32MP257/buildroot-external-st"]
+	path = Firmware/STM32MP257/buildroot-external-st
+	url = https://github.com/bootlin/buildroot-external-st.git
