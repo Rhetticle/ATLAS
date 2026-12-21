@@ -169,13 +169,13 @@ GenerateClassCluster=0
 DocumentUniqueId=KGJJACNQ
 
 [Document8]
-DocumentPath=..\..\..\..\..\..\..\..\Public\Documents\Altium\Libraries\Master\PMIC LDO+CTRL.SchDoc
+DocumentPath=PMIC LDO+CTRL.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=4
+AnnotateOrder=-1
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -183,7 +183,7 @@ ClassGenCCAutoRoomEnabled=0
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=MZGOOQGA
+DocumentUniqueId=ECVHQKJM
 
 [Document9]
 DocumentPath=ATLAS(STM32MP257).PcbDoc
