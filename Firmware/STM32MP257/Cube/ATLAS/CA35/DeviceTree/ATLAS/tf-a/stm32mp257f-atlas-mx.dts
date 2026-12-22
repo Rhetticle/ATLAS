@@ -36,6 +36,13 @@
 	};
 
 	/* USER CODE BEGIN root */
+	aliases {
+		serial0 = &uart5;
+	};
+
+	chosen {
+		stdout-path = "serial0:115200n8";
+	};
 	/* USER CODE END root */
 
 }; /*root*/
@@ -140,8 +147,8 @@
 	                                regulator-always-on;
 	                        };
 
-	                        vddio:buck4{
-	                                regulator-name = "vddio";
+	                        pmic_vddio:buck4{
+	                                regulator-name = "pmic_vddio";
 	                                regulator-min-microvolt = <1800000>;
 	                                regulator-max-microvolt = <1800000>;
 	                                regulator-always-on;
