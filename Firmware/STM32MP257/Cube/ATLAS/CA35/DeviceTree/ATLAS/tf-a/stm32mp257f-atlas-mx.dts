@@ -111,6 +111,10 @@
 	status = "okay";
 
 	/* USER CODE BEGIN ddr */
+	vdd-supply = <&vdd_ddr>;
+	vpp-supply = <&vpp_ddr>;
+	vtt-supply = <&vtt_ddr>;
+	vref-supply = <&vref_ddr>;
 	/* USER CODE END ddr */
 };
 
@@ -120,6 +124,128 @@
 	status = "okay";
 
 	/* USER CODE BEGIN i2c1 */
+			i2c-scl-rising-time-ns = <185>;
+	        i2c-scl-falling-time-ns = <20>;
+	        clock-frequency = <100000>;
+	        #address-cells = <1>;
+	        #size-cells = <0>;
+
+	        pmic2:stpmic@33{
+	                compatible = "st,stpmic2";
+	                reg = <0x33>;
+	                status = "okay";
+
+	                regulators{
+	                        compatible = "st,stpmic2-regulators";
+
+	                        vddcpu:buck1{
+	                                regulator-name = "vddcpu";
+	                                regulator-min-microvolt = <800000>;
+	                                regulator-max-microvolt = <910000>;
+	                                regulator-always-on;
+	                        };
+
+	                        vddcore:buck2{
+	                                regulator-name = "vddcore";
+	                                regulator-min-microvolt = <820000>;
+	                                regulator-max-microvolt = <820000>;
+	                                regulator-always-on;
+	                        };
+
+	                        vddgpu:buck3{
+	                                regulator-name = "vddgpu";
+	                                regulator-min-microvolt = <800000>;
+	                                regulator-max-microvolt = <900000>;
+	                                regulator-always-on;
+	                        };
+
+	                        vddio:buck4{
+	                                regulator-name = "vddio";
+	                                regulator-min-microvolt = <1800000>;
+	                                regulator-max-microvolt = <1800000>;
+	                                regulator-always-on;
+	                        };
+
+	                        v1v8:buck5{
+	                                regulator-name = "v1v8";
+	                                regulator-min-microvolt = <1800000>;
+	                                regulator-max-microvolt = <1800000>;
+	                                regulator-always-on;
+	                        };
+
+	                        vdd_ddr:buck6{
+	                                regulator-name = "vdd_ddr";
+	                                regulator-min-microvolt = <1200000>;
+	                                regulator-max-microvolt = <1200000>;
+	                        };
+	                        
+	                        vref_ddr:refddr{
+	                        		regulator-name = "vref_ddr";
+	                        		regulator-min-microvolt = <600000>;
+	                        		regulator-max-microvolt = <600000>;
+	                        };
+
+	                        eth1v8:buck7{
+	                                regulator-name = "eth1v8";
+	                                regulator-min-microvolt = <1800000>;
+	                                regulator-max-microvolt = <1800000>;
+	                                regulator-always-on;
+	                        };
+
+	                        vdda1v8_aon:ldo1{
+	                                regulator-name = "vdda1v8_aon";
+	                                regulator-min-microvolt = <1800000>;
+	                                regulator-max-microvolt = <1800000>;
+	                                regulator-always-on;
+	                        };
+
+	                        vdd_emmc:ldo2{
+	                                regulator-name = "vdd_emmc";
+	                                regulator-min-microvolt = <3300000>;
+	                                regulator-max-microvolt = <3300000>;
+	                                regulator-always-on;
+	                        };
+
+	                        vtt_ddr:ldo3{
+	                                regulator-name = "vtt_ddr";
+	                                regulator-min-microvolt = <600000>;
+	                                regulator-max-microvolt = <600000>;
+	                        };
+
+	                        vdd3v3_usb:ldo4{
+	                                regulator-name = "vdd3v3_usb";
+	                                regulator-min-microvolt = <3300000>;
+	                                regulator-max-microvolt = <3300000>;
+	                                regulator-always-on;
+	                        };
+
+	                        vpp_ddr:ldo5{
+	                                regulator-name = "vpp_ddr";
+	                                regulator-min-microvolt = <2500000>;
+	                                regulator-max-microvolt = <2500000>;
+	                        };
+	                        
+	                        eth1v2:ldo6{
+	                        		regulator-name = "eth1v2";
+	                        		regulator-min-microvolt = <1200000>;
+	                        		regulator-max-microvolt = <1200000>;
+	                        };
+
+	                        vdd_3v3:ldo7{
+	                                regulator-name = "vdd_3v3";
+	                                regulator-min-microvolt = <3300000>;
+	                                regulator-max-microvolt = <3300000>;
+	                                regulator-always-on;
+	                        };
+
+	                        vddio_sdcard:ldo8{
+	                                regulator-name = "vddio_sdcard";
+	                                regulator-min-microvolt = <3300000>;
+	                                regulator-max-microvolt = <3300000>;
+	                                regulator-always-on;
+	                        };
+	                };
+	        };
 	/* USER CODE END i2c1 */
 };
 
@@ -143,6 +269,10 @@
 	status = "okay";
 
 	/* USER CODE BEGIN sdmmc2 */
+	st,neg-edge;
+	bus-width = <4>;
+	vmmc-supply = <&vdd_3v3>;
+	vqmmc-supply = <&vddio>;
 	/* USER CODE END sdmmc2 */
 };
 
