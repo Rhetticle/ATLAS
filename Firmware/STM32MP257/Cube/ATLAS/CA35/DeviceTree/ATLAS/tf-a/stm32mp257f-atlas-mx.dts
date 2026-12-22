@@ -51,25 +51,6 @@
 		};
 	};
 
-	sdmmc2_pins_mx: sdmmc2_mx-0 {
-		pins1 {
-			pinmux = <STM32_PINMUX('E', 8, AF12)>, /* SDMMC2_D2 */
-					 <STM32_PINMUX('E', 11, AF12)>, /* SDMMC2_D1 */
-					 <STM32_PINMUX('E', 12, AF12)>, /* SDMMC2_D3 */
-					 <STM32_PINMUX('E', 13, AF12)>, /* SDMMC2_D0 */
-					 <STM32_PINMUX('E', 15, AF12)>; /* SDMMC2_CMD */
-			bias-disable;
-			drive-push-pull;
-			slew-rate = <1>;
-		};
-		pins2 {
-			pinmux = <STM32_PINMUX('E', 14, AF12)>; /* SDMMC2_CK */
-			bias-disable;
-			drive-push-pull;
-			slew-rate = <3>;
-		};
-	};
-
 	uart5_pins_mx: uart5_mx-0 {
 		pins1 {
 			pinmux = <STM32_PINMUX('A', 0, AF5)>; /* UART5_TX */
@@ -100,11 +81,11 @@
 	/* USER CODE END bsec */
 };
 
-&dcache {
+&combophy {
 	status = "okay";
 
-	/* USER CODE BEGIN dcache */
-	/* USER CODE END dcache */
+	/* USER CODE BEGIN combophy */
+	/* USER CODE END combophy */
 };
 
 &ddr {
@@ -181,8 +162,6 @@
 	                        
 	                        vref_ddr:refddr{
 	                        		regulator-name = "vref_ddr";
-	                        		regulator-min-microvolt = <600000>;
-	                        		regulator-max-microvolt = <600000>;
 	                        };
 
 	                        eth1v8:buck7{
@@ -208,8 +187,6 @@
 
 	                        vtt_ddr:ldo3{
 	                                regulator-name = "vtt_ddr";
-	                                regulator-min-microvolt = <600000>;
-	                                regulator-max-microvolt = <600000>;
 	                        };
 
 	                        vdd3v3_usb:ldo4{
@@ -249,31 +226,11 @@
 	/* USER CODE END i2c1 */
 };
 
-&icache {
-	status = "okay";
-
-	/* USER CODE BEGIN icache */
-	/* USER CODE END icache */
-};
-
 &rcc {
 	status = "okay";
 
 	/* USER CODE BEGIN rcc */
 	/* USER CODE END rcc */
-};
-
-&sdmmc2 {
-	pinctrl-names = "default";
-	pinctrl-0 = <&sdmmc2_pins_mx>;
-	status = "okay";
-
-	/* USER CODE BEGIN sdmmc2 */
-	st,neg-edge;
-	bus-width = <4>;
-	vmmc-supply = <&vdd_3v3>;
-	vqmmc-supply = <&vddio>;
-	/* USER CODE END sdmmc2 */
 };
 
 &uart5 {
@@ -283,6 +240,20 @@
 
 	/* USER CODE BEGIN uart5 */
 	/* USER CODE END uart5 */
+};
+
+&usb2_phy2 {
+	status = "okay";
+
+	/* USER CODE BEGIN usb2_phy2 */
+	/* USER CODE END usb2_phy2 */
+};
+
+&usb3dr {
+	status = "okay";
+
+	/* USER CODE BEGIN usb3dr */
+	/* USER CODE END usb3dr */
 };
 
 /* USER CODE BEGIN addons */

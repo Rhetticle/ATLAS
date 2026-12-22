@@ -33,7 +33,7 @@
 	/* USER CODE END clk_lse */
 };
 &clk_hse {
-	clock-frequency = <24000000>;
+	clock-frequency = <40000000>;
 
 	/* USER CODE BEGIN clk_hse */
 	/* USER CODE END clk_hse */
@@ -53,9 +53,9 @@
 		FLEXGEN_CFG(9, XBAR_SRC_HSI_KER, 0, 0)
 		FLEXGEN_CFG(12, XBAR_SRC_HSI_KER, 0, 0)
 		FLEXGEN_CFG(33, XBAR_SRC_HSI_KER, 0, 0)
-		FLEXGEN_CFG(43, XBAR_SRC_PLL8, 0, 24)
-		FLEXGEN_CFG(44, XBAR_SRC_PLL8, 0, 7)
-		FLEXGEN_CFG(45, XBAR_SRC_PLL8, 0, 3)
+		FLEXGEN_CFG(43, XBAR_SRC_PLL8, 0, 0)
+		FLEXGEN_CFG(44, XBAR_SRC_PLL8, 0, 0)
+		FLEXGEN_CFG(45, XBAR_SRC_PLL8, 0, 0)
 		FLEXGEN_CFG(52, XBAR_SRC_HSI_KER, 0, 0)
 		FLEXGEN_CFG(63, XBAR_SRC_HSI_KER, 0, 0)
 	>;
@@ -75,9 +75,9 @@
 	>;
 
 	pll1:st,pll-1 {
-		st,pll = <&pll1_cfg_1600MHz>;
+		st,pll = <&pll1_cfg_96MHz>;
 
-		pll1_cfg_1600MHz: pll1-cfg-1600MHz{
+		pll1_cfg_96MHz: pll1-cfg-96MHz{
 			cfg = <25 1 1 1>;
 			src = <MUX_CFG(MUX_MUXSEL5, MUXSEL_HSI)>;
 		};
@@ -86,10 +86,10 @@
 	};
 
 	pll2:st,pll-2 {
-		st,pll = <&pll2_cfg_400MHz>;
+		st,pll = <&pll2_cfg_96MHz>;
 
-		pll2_cfg_400MHz: pll2-cfg-400MHz{
-			cfg = <25 1 1 4>;
+		pll2_cfg_96MHz: pll2-cfg-96MHz{
+			cfg = <25 1 1 1>;
 			src = <MUX_CFG(MUX_MUXSEL6, MUXSEL_HSI)>;
 		};
 		/* USER CODE BEGIN pll2 */
@@ -97,9 +97,9 @@
 	};
 
 	pll8:st,pll-8 {
-		st,pll = <&pll8_cfg_1600MHz>;
+		st,pll = <&pll8_cfg_96MHz>;
 
-		pll8_cfg_1600MHz: pll8-cfg-1600MHz{
+		pll8_cfg_96MHz: pll8-cfg-96MHz{
 			cfg = <25 1 1 1>;
 			src = <MUX_CFG(MUX_MUXSEL4, MUXSEL_HSI)>;
 		};

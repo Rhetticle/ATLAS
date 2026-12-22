@@ -157,13 +157,6 @@
 	/* USER CODE END pinctrl_z */
 };
 
-&dcache {
-	status = "okay";
-
-	/* USER CODE BEGIN dcache */
-	/* USER CODE END dcache */
-};
-
 &hpdma {
 	status = "okay";
 
@@ -193,13 +186,6 @@
 
 	/* USER CODE BEGIN i2c1 */
 	/* USER CODE END i2c1 */
-};
-
-&icache {
-	status = "okay";
-
-	/* USER CODE BEGIN icache */
-	/* USER CODE END icache */
 };
 
 &m33_rproc {
