@@ -234,6 +234,13 @@
 	/* USER CODE END rcc */
 };
 
+&rng {
+	status = "okay";
+
+	/* USER CODE BEGIN rng */
+	/* USER CODE END rng */
+};
+
 &uart5 {
 	pinctrl-names = "default";
 	pinctrl-0 = <&uart5_pins_mx>;

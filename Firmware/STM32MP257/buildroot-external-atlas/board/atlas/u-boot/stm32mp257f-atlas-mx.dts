@@ -32,6 +32,12 @@
 	};
 
 	/* USER CODE BEGIN root */
+	aliases {
+		serial0 = &uart5;
+	};
+	chosen {
+		stdout-path = "serial0:115200n8";
+	};
 	/* USER CODE END root */
 
 	clocks{
@@ -116,13 +122,16 @@
 	};
 
 	uart5_pins_mx: uart5_mx-0 {
+		bootph-all;
 		pins1 {
+			bootph-all;
 			pinmux = <STM32_PINMUX('A', 0, AF5)>; /* UART5_TX */
 			bias-disable;
 			drive-push-pull;
 			slew-rate = <0>;
 		};
 		pins2 {
+			bootph-all;
 			pinmux = <STM32_PINMUX('B', 15, AF5)>; /* UART5_RX */
 			bias-disable;
 			drive-push-pull;
@@ -199,6 +208,7 @@
 };
 
 &uart5 {
+	bootph-all;
 	pinctrl-names = "default", "idle", "sleep";
 	pinctrl-0 = <&uart5_pins_mx>;
 	pinctrl-1 = <&uart5_idle_pins_mx>;

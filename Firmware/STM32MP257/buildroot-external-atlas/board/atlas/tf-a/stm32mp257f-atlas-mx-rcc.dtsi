@@ -54,9 +54,9 @@
 		FLEXGEN_CFG(12, XBAR_SRC_HSI_KER, 0, 0)
 		FLEXGEN_CFG(33, XBAR_SRC_HSI_KER, 0, 0)
 		FLEXGEN_CFG(34, XBAR_SRC_HSE_KER, 0, 0)
-		FLEXGEN_CFG(43, XBAR_SRC_PLL8, 0, 0)
-		FLEXGEN_CFG(44, XBAR_SRC_PLL8, 0, 0)
-		FLEXGEN_CFG(45, XBAR_SRC_PLL8, 0, 0)
+		FLEXGEN_CFG(43, XBAR_SRC_PLL8, 0, 24)
+		FLEXGEN_CFG(44, XBAR_SRC_PLL8, 0, 7)
+		FLEXGEN_CFG(45, XBAR_SRC_PLL8, 0, 3)
 		FLEXGEN_CFG(58, XBAR_SRC_HSE_KER, 0, 0)
 		FLEXGEN_CFG(63, XBAR_SRC_HSI_KER, 0, 0)
 	>;
@@ -75,16 +75,18 @@
 		MUX_CFG(MUX_USB2PHY2, MUX_USB2PHY2_FLEX58)
 		MUX_CFG(MUX_USB3PCIEPHY, MUX_USB3PCIEPHY_FLEX34)
 
+		MUX_CFG(MUX_RTC, MUX_RTC_LSI)
+
 	>;
 
 	pll1:st,pll-1 {
-		st,pll = <&pll1_cfg_1600MHz>;
+		st,pll = <&pll1_cfg_1200Mhz>;
 
-		pll1_cfg_1600MHz: pll1-cfg-1600MHz{
-			cfg = <200 3 1 1>;
-			src = <MUX_CFG(MUX_MUXSEL5, MUXSEL_HSE)>;
-		};
 		/* USER CODE BEGIN pll1 */
+		pll1_cfg_1200Mhz: pll1-cfg-1200Mhz {
+        	cfg = <100 2 1 1>;
+        	src = <MUX_CFG(MUX_MUXSEL5, MUXSEL_HSE)>;
+		};
 		/* USER CODE END pll1 */
 	};
 
@@ -100,9 +102,9 @@
 	};
 
 	pll8:st,pll-8 {
-		st,pll = <&pll8_cfg_96MHz>;
+		st,pll = <&pll8_cfg_1600MHz>;
 
-		pll8_cfg_96MHz: pll8-cfg-96MHz{
+		pll8_cfg_1600MHz: pll8-cfg-1600MHz{
 			cfg = <25 1 1 1>;
 			src = <MUX_CFG(MUX_MUXSEL4, MUXSEL_HSI)>;
 		};
