@@ -91,6 +91,13 @@
 	/* USER CODE END rcc */
 };
 
+&rng {
+	status = "okay";
+
+	/* USER CODE BEGIN rng */
+	/* USER CODE END rng */
+};
+
 /* USER CODE BEGIN addons */
 /* USER CODE END addons */
 
