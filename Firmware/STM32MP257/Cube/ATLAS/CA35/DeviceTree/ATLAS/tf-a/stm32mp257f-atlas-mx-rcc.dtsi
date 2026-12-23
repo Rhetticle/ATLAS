@@ -100,9 +100,9 @@
 	};
 
 	pll8:st,pll-8 {
-		st,pll = <&pll8_cfg_96MHz>;
+		st,pll = <&pll8_cfg_1600MHz>;
 
-		pll8_cfg_96MHz: pll8-cfg-96MHz{
+		pll8_cfg_1600MHz: pll8-cfg-1600MHz{
 			cfg = <25 1 1 1>;
 			src = <MUX_CFG(MUX_MUXSEL4, MUXSEL_HSI)>;
 		};

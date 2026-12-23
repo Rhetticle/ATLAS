@@ -13,7 +13,7 @@
  * System frequency: 800000kHz
  * Address mapping type: RBC
  *
- * Save Date: 2026.12.22, save Time: 22:28:37
+ * Save Date: 2026.12.23, save Time: 11:25:09
  */
 
 #define DDR_MEM_NAME "DDR4 16bits 800000kHz"
