@@ -31,6 +31,14 @@
 			max-size = <0x2000000>;
 		};
 	};
+	st-mem-firewall {
+		bl31-context@81fc0000 {
+			st,protreg = <RISAFPROT(RISAF_REG_ID(7), RIF_CID0_BF|RIF_CID1_BF, RIF_CID0_BF|RIF_CID1_BF, 0, RIF_SEC, RIF_ENC_DIS, RIF_BREN_EN)>;
+		};
+		op-tee@82000000 {
+			st,protreg = <RISAFPROT(RISAF_REG_ID(8), RIF_CID0_BF|RIF_CID1_BF, RIF_CID0_BF|RIF_CID1_BF, 0, RIF_SEC, RIF_ENC_DIS, RIF_BREN_EN)>;
+		};
+	};
 	/* USER CODE END root */
 };
 

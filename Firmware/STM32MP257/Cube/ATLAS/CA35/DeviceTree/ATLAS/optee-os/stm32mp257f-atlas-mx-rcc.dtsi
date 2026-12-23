@@ -41,6 +41,11 @@
 
 &rcc {
 
+	clocks = <&clk_hse>, <&clk_hsi>, <&clk_lsi>,
+		 <&clk_msi>, <&clk_i2sin>;
+	clock-names = "clk-hse", "clk-hsi", "clk-lsi",
+		      "clk-msi", "clk-i2sin";
+	
 	st,flexgen = <
 
 		FLEXGEN_CFG(0, XBAR_SRC_HSI, 0, 0)
@@ -71,6 +76,8 @@
 
 	st,kerclk = <
 		MUX_CFG(MUX_D3PER, MUX_D3PER_MSI)
+
+		MUX_CFG(MUX_RTC, MUX_RTC_LSI)
 
 	>;
 

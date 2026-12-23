@@ -35,6 +35,12 @@
 	};
 
 	/* USER CODE BEGIN root */
+	aliases {
+		serial0 = &uart5;
+	};
+	chosen {
+		stdout-path = "serial0:115200n8";
+	};
 	/* USER CODE END root */
 
 }; /*root*/
@@ -96,6 +102,13 @@
 
 	/* USER CODE BEGIN rng */
 	/* USER CODE END rng */
+};
+
+&rtc {
+	status = "okay";
+
+	/* USER CODE BEGIN rtc */
+	/* USER CODE END rtc */
 };
 
 /* USER CODE BEGIN addons */
